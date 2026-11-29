@@ -1,7 +1,7 @@
--- PROPOSAL ONLY: 25 November 2026, 20:20 and 21:00 court swaps.
+-- APPLIED RECEIPT: 25 November court swaps; production transaction 1846. DO NOT RERUN.
 -- 20:20: Buckle City-King ADL Court 1; MTS FC-Rinnai Court 2.
 -- 21:00: Xaywan-Goldlink Up Court 1; AFG-Umoja Stars Court 2.
--- Requires specific SQL exception approval; no other assignment or result changes.
+-- Applied with explicit organiser approval. Full anonymous readback verifies only four courts/version metadata changed; all results preserved.
 BEGIN;
 SET LOCAL lock_timeout='5s';
 SET LOCAL statement_timeout='30s';

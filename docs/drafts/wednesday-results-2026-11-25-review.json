@@ -1,0 +1,157 @@
+{
+  "changedFixtures": 9,
+  "changedPairings": 9,
+  "rounds": [
+    5,
+    6,
+    7,
+    23
+  ],
+  "maxHomeAwayStreak": 4,
+  "matches": 240,
+  "teams": 16,
+  "matchesPerTeam": 30,
+  "meetingsPerPair": 2,
+  "resultsPreserved": 32,
+  "changes": [
+    {
+      "id": "62c63a21-4127-4e63-af96-f1b26f3710c0",
+      "date": "2026-11-25",
+      "time": "19:40",
+      "court": 1,
+      "before": "Kuq E Zi vs Kawsar FC",
+      "after": "Ghazni United vs Kuq E Zi"
+    },
+    {
+      "id": "b359dbdb-9403-4038-a1b5-a31287e2803f",
+      "date": "2026-11-25",
+      "time": "19:40",
+      "court": 2,
+      "before": "Pops vs Ghazni United",
+      "after": "Kawsar FC vs Pops"
+    },
+    {
+      "id": "c6df7106-577d-4825-8399-0c44efda06f2",
+      "date": "2026-12-02",
+      "time": "19:00",
+      "court": 1,
+      "before": "Kawsar FC vs Pops",
+      "after": "Kawsar FC vs Ibiza"
+    },
+    {
+      "id": "8aba98e7-44e2-4d7e-b531-2087397d4ac2",
+      "date": "2026-12-02",
+      "time": "19:00",
+      "court": 2,
+      "before": "Ibiza vs AFG",
+      "after": "Pops vs AFG"
+    },
+    {
+      "id": "ae42eb61-f8f5-4d11-beab-f2fe7654ef2a",
+      "date": "2026-12-09",
+      "time": "19:00",
+      "court": 1,
+      "before": "Pops vs AFG",
+      "after": "Kawsar FC vs Goldlink Up"
+    },
+    {
+      "id": "85870fd5-0daf-436d-842c-1393a879891d",
+      "date": "2026-12-09",
+      "time": "19:00",
+      "court": 2,
+      "before": "Kawsar FC vs Ibiza",
+      "after": "Ibiza vs AFG"
+    },
+    {
+      "id": "0c6008ac-ac84-421b-9ae6-7a7e42ae77c9",
+      "date": "2026-12-09",
+      "time": "19:40",
+      "court": 2,
+      "before": "Ghazni United vs Goldlink Up",
+      "after": "Pops vs Ghazni United"
+    },
+    {
+      "id": "b5d4daea-e07b-4e5b-a1a8-340f0f9b1c0c",
+      "date": "2027-04-14",
+      "time": "19:40",
+      "court": 2,
+      "before": "Ghazni United vs Kuq E Zi",
+      "after": "Kuq E Zi vs Kawsar FC"
+    },
+    {
+      "id": "c5d27254-8051-42ac-8339-2ccf8206f9d6",
+      "date": "2027-04-14",
+      "time": "20:20",
+      "court": 1,
+      "before": "Kawsar FC vs Goldlink Up",
+      "after": "Ghazni United vs Goldlink Up"
+    }
+  ],
+  "applied": true,
+  "results": [
+    {
+      "id": "2f52f0d1-5d14-462e-a8f3-99639d8a8271",
+      "home": "Dream Team",
+      "away": "Misfits",
+      "home_score": 9,
+      "away_score": 10
+    },
+    {
+      "id": "49a8ffac-2f23-4d76-9003-63dfb71a33af",
+      "home": "Wildcats",
+      "away": "Ibiza",
+      "home_score": 3,
+      "away_score": 2
+    },
+    {
+      "id": "62c63a21-4127-4e63-af96-f1b26f3710c0",
+      "home": "Ghazni United",
+      "away": "Kuq E Zi",
+      "home_score": 7,
+      "away_score": 5
+    },
+    {
+      "id": "b359dbdb-9403-4038-a1b5-a31287e2803f",
+      "home": "Kawsar FC",
+      "away": "Pops",
+      "home_score": 0,
+      "away_score": 5
+    },
+    {
+      "id": "d85f40cb-4e60-459e-a171-d506e816c855",
+      "home": "MTS FC",
+      "away": "Rinnai",
+      "home_score": 5,
+      "away_score": 8
+    },
+    {
+      "id": "27291b93-73d1-4d3e-9195-7753f46fded3",
+      "home": "Buckle City",
+      "away": "King ADL",
+      "home_score": 5,
+      "away_score": 0
+    },
+    {
+      "id": "ec77e117-f603-434b-b678-30313ab426ea",
+      "home": "Xaywan",
+      "away": "Goldlink Up",
+      "home_score": 9,
+      "away_score": 9
+    },
+    {
+      "id": "dfeb5483-0ccc-47dc-8270-0c42aa51d172",
+      "home": "AFG",
+      "away": "Umoja Stars",
+      "home_score": 6,
+      "away_score": 7
+    }
+  ],
+  "resultsToPublish": 8,
+  "existingResultsPreservedAcrossBothNights": 79,
+  "actualPairingChanges": 2,
+  "futurePairingRepairs": 7,
+  "forfeits": 0,
+  "checks": "Disposable PostgreSQL: exact result scores, FK/uniqueness/version/audit triggers, existing data preservation, forced rollback and repeat rejection passed. Application standings preview: 16 teams with five played, exact points/goals increments; next round 2 December. These local checks preceded the approved production application.",
+  "transactionId": 1860,
+  "verification": "Anonymous readback matches all nine fixture changes and eight exact ordinary results. All 79 earlier results, Monday, profiles, times and courts unchanged. Application standings match preview: 16 teams with five played; next Wednesday 2 December. Snapshot validation/check passed."
+}
