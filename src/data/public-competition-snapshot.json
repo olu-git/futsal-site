@@ -196,8 +196,8 @@
         "name": "Buckle City",
         "night": "wednesday",
         "division": "A",
-        "active": true,
-        "standingsEligible": true
+        "active": false,
+        "standingsEligible": false
       },
       {
         "id": "wed-dream-team",
@@ -257,8 +257,8 @@
         "name": "King ADL",
         "night": "wednesday",
         "division": "A",
-        "active": true,
-        "standingsEligible": true,
+        "active": false,
+        "standingsEligible": false,
         "kitColour": "#111111"
       },
       {
@@ -3269,15 +3269,15 @@
         "status": "scheduled"
       },
       {
-        "id": "563010e1-6d8e-46b8-81bf-2873aec632ef",
+        "id": "c2114b41-27ce-463e-8fb8-6d61626b7555",
         "night": "wednesday",
         "division": "A",
         "round": 6,
         "date": "2026-12-02",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "wed-xaywan",
-        "awayTeam": "wed-buckle-city",
+        "homeTeam": "wed-goldlink-up",
+        "awayTeam": "wed-rinnai",
         "status": "scheduled"
       },
       {
@@ -3289,7 +3289,7 @@
         "time": "19:40",
         "court": 2,
         "homeTeam": "wed-mts-fc",
-        "awayTeam": "wed-king-adl",
+        "awayTeam": "wed-xaywan",
         "status": "scheduled"
       },
       {
@@ -3329,18 +3329,6 @@
         "status": "scheduled"
       },
       {
-        "id": "c2114b41-27ce-463e-8fb8-6d61626b7555",
-        "night": "wednesday",
-        "division": "A",
-        "round": 6,
-        "date": "2026-12-02",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-goldlink-up",
-        "awayTeam": "wed-rinnai",
-        "status": "scheduled"
-      },
-      {
         "id": "ae42eb61-f8f5-4d11-beab-f2fe7654ef2a",
         "night": "wednesday",
         "division": "A",
@@ -3348,8 +3336,8 @@
         "date": "2026-12-09",
         "time": "19:00",
         "court": 1,
-        "homeTeam": "wed-hazara-united",
-        "awayTeam": "wed-goldlink-up",
+        "homeTeam": "wed-goldlink-up",
+        "awayTeam": "wed-mts-fc",
         "status": "scheduled"
       },
       {
@@ -3408,7 +3396,7 @@
         "date": "2026-12-09",
         "time": "20:20",
         "court": 2,
-        "homeTeam": "wed-king-adl",
+        "homeTeam": "wed-hazara-united",
         "awayTeam": "wed-misfits",
         "status": "scheduled"
       },
@@ -3422,18 +3410,6 @@
         "court": 1,
         "homeTeam": "wed-umoja-stars",
         "awayTeam": "wed-wildcats",
-        "status": "scheduled"
-      },
-      {
-        "id": "fc57313e-7f20-412c-9dab-60b9466aa916",
-        "night": "wednesday",
-        "division": "A",
-        "round": 7,
-        "date": "2026-12-09",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-mts-fc",
-        "awayTeam": "wed-buckle-city",
         "status": "scheduled"
       },
       {
@@ -3480,8 +3456,8 @@
         "date": "2026-12-16",
         "time": "19:40",
         "court": 2,
-        "homeTeam": "wed-ghazni-united",
-        "awayTeam": "wed-mts-fc",
+        "homeTeam": "wed-wildcats",
+        "awayTeam": "wed-ghazni-united",
         "status": "scheduled"
       },
       {
@@ -3504,8 +3480,8 @@
         "date": "2026-12-16",
         "time": "20:20",
         "court": 2,
-        "homeTeam": "wed-ibiza",
-        "awayTeam": "wed-xaywan",
+        "homeTeam": "wed-mts-fc",
+        "awayTeam": "wed-ibiza",
         "status": "scheduled"
       },
       {
@@ -3516,20 +3492,8 @@
         "date": "2026-12-16",
         "time": "21:00",
         "court": 1,
-        "homeTeam": "wed-buckle-city",
+        "homeTeam": "wed-xaywan",
         "awayTeam": "wed-umoja-stars",
-        "status": "scheduled"
-      },
-      {
-        "id": "f0eaaa17-db74-45c1-b596-fe00275ef7db",
-        "night": "wednesday",
-        "division": "A",
-        "round": 8,
-        "date": "2026-12-16",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-wildcats",
-        "awayTeam": "wed-king-adl",
         "status": "scheduled"
       },
       {
@@ -3540,8 +3504,8 @@
         "date": "2026-12-23",
         "time": "19:00",
         "court": 1,
-        "homeTeam": "wed-buckle-city",
-        "awayTeam": "wed-goldlink-up",
+        "homeTeam": "wed-goldlink-up",
+        "awayTeam": "wed-kuq-e-zi",
         "status": "scheduled"
       },
       {
@@ -3569,15 +3533,15 @@
         "status": "scheduled"
       },
       {
-        "id": "c36da8f2-6510-4b65-8032-490685629072",
+        "id": "83b3127c-431d-4f83-bdce-65a3a36ff467",
         "night": "wednesday",
         "division": "A",
         "round": 9,
         "date": "2026-12-23",
         "time": "19:40",
         "court": 2,
-        "homeTeam": "wed-kuq-e-zi",
-        "awayTeam": "wed-king-adl",
+        "homeTeam": "wed-rinnai",
+        "awayTeam": "wed-wildcats",
         "status": "scheduled"
       },
       {
@@ -3617,18 +3581,6 @@
         "status": "scheduled"
       },
       {
-        "id": "83b3127c-431d-4f83-bdce-65a3a36ff467",
-        "night": "wednesday",
-        "division": "A",
-        "round": 9,
-        "date": "2026-12-23",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-rinnai",
-        "awayTeam": "wed-wildcats",
-        "status": "scheduled"
-      },
-      {
         "id": "cf164c1d-68d7-4156-8be8-3c08ee3c5519",
         "night": "wednesday",
         "division": "A",
@@ -3636,7 +3588,7 @@
         "date": "2027-01-13",
         "time": "19:00",
         "court": 1,
-        "homeTeam": "wed-wildcats",
+        "homeTeam": "wed-kuq-e-zi",
         "awayTeam": "wed-pops",
         "status": "scheduled"
       },
@@ -3648,8 +3600,8 @@
         "date": "2027-01-13",
         "time": "19:00",
         "court": 2,
-        "homeTeam": "wed-afg",
-        "awayTeam": "wed-kuq-e-zi",
+        "homeTeam": "wed-xaywan",
+        "awayTeam": "wed-afg",
         "status": "scheduled"
       },
       {
@@ -3672,8 +3624,8 @@
         "date": "2027-01-13",
         "time": "19:40",
         "court": 2,
-        "homeTeam": "wed-rinnai",
-        "awayTeam": "wed-buckle-city",
+        "homeTeam": "wed-misfits",
+        "awayTeam": "wed-rinnai",
         "status": "scheduled"
       },
       {
@@ -3684,8 +3636,8 @@
         "date": "2027-01-13",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-hazara-united",
-        "awayTeam": "wed-ghazni-united",
+        "homeTeam": "wed-ghazni-united",
+        "awayTeam": "wed-hazara-united",
         "status": "scheduled"
       },
       {
@@ -3697,7 +3649,7 @@
         "time": "20:20",
         "court": 2,
         "homeTeam": "wed-ibiza",
-        "awayTeam": "wed-misfits",
+        "awayTeam": "wed-wildcats",
         "status": "scheduled"
       },
       {
@@ -3710,18 +3662,6 @@
         "court": 1,
         "homeTeam": "wed-umoja-stars",
         "awayTeam": "wed-goldlink-up",
-        "status": "scheduled"
-      },
-      {
-        "id": "fd77a8cc-b1cf-49ed-b43e-2aa45be9c308",
-        "night": "wednesday",
-        "division": "A",
-        "round": 10,
-        "date": "2027-01-13",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-xaywan",
-        "awayTeam": "wed-king-adl",
         "status": "scheduled"
       },
       {
@@ -3780,7 +3720,7 @@
         "date": "2027-01-20",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-buckle-city",
+        "homeTeam": "wed-rinnai",
         "awayTeam": "wed-afg",
         "status": "scheduled"
       },
@@ -3806,18 +3746,6 @@
         "court": 1,
         "homeTeam": "wed-wildcats",
         "awayTeam": "wed-umoja-stars",
-        "status": "scheduled"
-      },
-      {
-        "id": "90a1123e-41f6-4289-89ce-fe895af39774",
-        "night": "wednesday",
-        "division": "A",
-        "round": 11,
-        "date": "2027-01-20",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-king-adl",
-        "awayTeam": "wed-rinnai",
         "status": "scheduled"
       },
       {
@@ -3876,7 +3804,7 @@
         "date": "2027-01-27",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-king-adl",
+        "homeTeam": "wed-hazara-united",
         "awayTeam": "wed-goldlink-up",
         "status": "scheduled"
       },
@@ -3905,39 +3833,27 @@
         "status": "scheduled"
       },
       {
-        "id": "de775aeb-74dd-4c31-b813-2c2151f71f20",
-        "night": "wednesday",
-        "division": "A",
-        "round": 12,
-        "date": "2027-01-27",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-buckle-city",
-        "awayTeam": "wed-hazara-united",
-        "status": "scheduled"
-      },
-      {
-        "id": "8114b32b-71e3-4b51-8d3c-a83860f02e3b",
-        "night": "wednesday",
-        "division": "A",
-        "round": 13,
-        "date": "2027-02-03",
-        "time": "19:00",
-        "court": 1,
-        "homeTeam": "wed-buckle-city",
-        "awayTeam": "wed-kuq-e-zi",
-        "status": "scheduled"
-      },
-      {
         "id": "6f36e609-49ef-4b36-91bf-91fc748a6852",
         "night": "wednesday",
         "division": "A",
         "round": 13,
         "date": "2027-02-03",
         "time": "19:00",
-        "court": 2,
+        "court": 1,
         "homeTeam": "wed-wildcats",
         "awayTeam": "wed-xaywan",
+        "status": "scheduled"
+      },
+      {
+        "id": "10300b22-f16d-4368-9174-6261c6f349c3",
+        "night": "wednesday",
+        "division": "A",
+        "round": 13,
+        "date": "2027-02-03",
+        "time": "19:00",
+        "court": 2,
+        "homeTeam": "wed-mts-fc",
+        "awayTeam": "wed-hazara-united",
         "status": "scheduled"
       },
       {
@@ -3948,8 +3864,8 @@
         "date": "2027-02-03",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "wed-dream-team",
-        "awayTeam": "wed-king-adl",
+        "homeTeam": "wed-kuq-e-zi",
+        "awayTeam": "wed-dream-team",
         "status": "scheduled"
       },
       {
@@ -3998,18 +3914,6 @@
         "court": 1,
         "homeTeam": "wed-umoja-stars",
         "awayTeam": "wed-ibiza",
-        "status": "scheduled"
-      },
-      {
-        "id": "10300b22-f16d-4368-9174-6261c6f349c3",
-        "night": "wednesday",
-        "division": "A",
-        "round": 13,
-        "date": "2027-02-03",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-mts-fc",
-        "awayTeam": "wed-hazara-united",
         "status": "scheduled"
       },
       {
@@ -4069,19 +3973,19 @@
         "time": "20:20",
         "court": 1,
         "homeTeam": "wed-goldlink-up",
-        "awayTeam": "wed-buckle-city",
+        "awayTeam": "wed-ghazni-united",
         "status": "scheduled"
       },
       {
-        "id": "8ea47029-2f81-4506-926d-dc9e16f4a809",
+        "id": "b34d497d-6bcc-464f-8ba7-4b8620043e23",
         "night": "wednesday",
         "division": "A",
         "round": 14,
         "date": "2027-02-10",
         "time": "20:20",
         "court": 2,
-        "homeTeam": "wed-ghazni-united",
-        "awayTeam": "wed-king-adl",
+        "homeTeam": "wed-wildcats",
+        "awayTeam": "wed-mts-fc",
         "status": "scheduled"
       },
       {
@@ -4094,18 +3998,6 @@
         "court": 1,
         "homeTeam": "wed-hazara-united",
         "awayTeam": "wed-umoja-stars",
-        "status": "scheduled"
-      },
-      {
-        "id": "b34d497d-6bcc-464f-8ba7-4b8620043e23",
-        "night": "wednesday",
-        "division": "A",
-        "round": 14,
-        "date": "2027-02-10",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-wildcats",
-        "awayTeam": "wed-mts-fc",
         "status": "scheduled"
       },
       {
@@ -4140,8 +4032,8 @@
         "date": "2027-02-17",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "wed-king-adl",
-        "awayTeam": "wed-hazara-united",
+        "homeTeam": "wed-ibiza",
+        "awayTeam": "wed-rinnai",
         "status": "scheduled"
       },
       {
@@ -4164,8 +4056,8 @@
         "date": "2027-02-17",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-kuq-e-zi",
-        "awayTeam": "wed-pops",
+        "homeTeam": "wed-pops",
+        "awayTeam": "wed-mts-fc",
         "status": "scheduled"
       },
       {
@@ -4176,8 +4068,8 @@
         "date": "2027-02-17",
         "time": "20:20",
         "court": 2,
-        "homeTeam": "wed-rinnai",
-        "awayTeam": "wed-mts-fc",
+        "homeTeam": "wed-hazara-united",
+        "awayTeam": "wed-kuq-e-zi",
         "status": "scheduled"
       },
       {
@@ -4190,18 +4082,6 @@
         "court": 1,
         "homeTeam": "wed-umoja-stars",
         "awayTeam": "wed-xaywan",
-        "status": "scheduled"
-      },
-      {
-        "id": "62111ee9-e170-481a-a470-b00ac74fe22e",
-        "night": "wednesday",
-        "division": "A",
-        "round": 15,
-        "date": "2027-02-17",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-ibiza",
-        "awayTeam": "wed-buckle-city",
         "status": "scheduled"
       },
       {
@@ -4236,8 +4116,8 @@
         "date": "2027-02-24",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "wed-pops",
-        "awayTeam": "wed-dream-team",
+        "homeTeam": "wed-dream-team",
+        "awayTeam": "wed-pops",
         "status": "scheduled"
       },
       {
@@ -4249,7 +4129,7 @@
         "time": "19:40",
         "court": 2,
         "homeTeam": "wed-ibiza",
-        "awayTeam": "wed-rinnai",
+        "awayTeam": "wed-xaywan",
         "status": "scheduled"
       },
       {
@@ -4284,20 +4164,8 @@
         "date": "2027-02-24",
         "time": "21:00",
         "court": 1,
-        "homeTeam": "wed-king-adl",
-        "awayTeam": "wed-xaywan",
-        "status": "scheduled"
-      },
-      {
-        "id": "51cfd885-f244-438e-b464-f7e52f023547",
-        "night": "wednesday",
-        "division": "A",
-        "round": 16,
-        "date": "2027-02-24",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-umoja-stars",
-        "awayTeam": "wed-buckle-city",
+        "homeTeam": "wed-rinnai",
+        "awayTeam": "wed-umoja-stars",
         "status": "scheduled"
       },
       {
@@ -4313,15 +4181,15 @@
         "status": "scheduled"
       },
       {
-        "id": "b96677aa-b577-403e-9fd6-189d3c5fe25c",
+        "id": "eb15f5b9-9388-484a-8720-13cd1b5e6483",
         "night": "wednesday",
         "division": "A",
         "round": 17,
         "date": "2027-03-03",
         "time": "19:00",
         "court": 2,
-        "homeTeam": "wed-buckle-city",
-        "awayTeam": "wed-pops",
+        "homeTeam": "wed-xaywan",
+        "awayTeam": "wed-wildcats",
         "status": "scheduled"
       },
       {
@@ -4332,7 +4200,7 @@
         "date": "2027-03-03",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "wed-king-adl",
+        "homeTeam": "wed-misfits",
         "awayTeam": "wed-dream-team",
         "status": "scheduled"
       },
@@ -4380,20 +4248,8 @@
         "date": "2027-03-03",
         "time": "21:00",
         "court": 1,
-        "homeTeam": "wed-misfits",
-        "awayTeam": "wed-umoja-stars",
-        "status": "scheduled"
-      },
-      {
-        "id": "eb15f5b9-9388-484a-8720-13cd1b5e6483",
-        "night": "wednesday",
-        "division": "A",
-        "round": 17,
-        "date": "2027-03-03",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-xaywan",
-        "awayTeam": "wed-wildcats",
+        "homeTeam": "wed-umoja-stars",
+        "awayTeam": "wed-pops",
         "status": "scheduled"
       },
       {
@@ -4416,8 +4272,8 @@
         "date": "2027-03-10",
         "time": "19:00",
         "court": 2,
-        "homeTeam": "wed-goldlink-up",
-        "awayTeam": "wed-ibiza",
+        "homeTeam": "wed-ibiza",
+        "awayTeam": "wed-misfits",
         "status": "scheduled"
       },
       {
@@ -4452,8 +4308,8 @@
         "date": "2027-03-10",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-misfits",
-        "awayTeam": "wed-king-adl",
+        "homeTeam": "wed-goldlink-up",
+        "awayTeam": "wed-xaywan",
         "status": "scheduled"
       },
       {
@@ -4464,8 +4320,8 @@
         "date": "2027-03-10",
         "time": "20:20",
         "court": 2,
-        "homeTeam": "wed-ghazni-united",
-        "awayTeam": "wed-hazara-united",
+        "homeTeam": "wed-hazara-united",
+        "awayTeam": "wed-ghazni-united",
         "status": "scheduled"
       },
       {
@@ -4478,18 +4334,6 @@
         "court": 1,
         "homeTeam": "wed-umoja-stars",
         "awayTeam": "wed-mts-fc",
-        "status": "scheduled"
-      },
-      {
-        "id": "90f4477e-d185-4e28-b734-da75930a6e43",
-        "night": "wednesday",
-        "division": "A",
-        "round": 18,
-        "date": "2027-03-10",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-buckle-city",
-        "awayTeam": "wed-xaywan",
         "status": "scheduled"
       },
       {
@@ -4553,15 +4397,15 @@
         "status": "scheduled"
       },
       {
-        "id": "9b6faf10-5594-45ec-bd03-fe88b365c84d",
+        "id": "0c69952a-df7f-43a4-a49d-1632f1d3b1e8",
         "night": "wednesday",
         "division": "A",
         "round": 19,
         "date": "2027-03-17",
         "time": "20:20",
         "court": 2,
-        "homeTeam": "wed-king-adl",
-        "awayTeam": "wed-buckle-city",
+        "homeTeam": "wed-goldlink-up",
+        "awayTeam": "wed-hazara-united",
         "status": "scheduled"
       },
       {
@@ -4574,18 +4418,6 @@
         "court": 1,
         "homeTeam": "wed-umoja-stars",
         "awayTeam": "wed-kuq-e-zi",
-        "status": "scheduled"
-      },
-      {
-        "id": "0c69952a-df7f-43a4-a49d-1632f1d3b1e8",
-        "night": "wednesday",
-        "division": "A",
-        "round": 19,
-        "date": "2027-03-17",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-goldlink-up",
-        "awayTeam": "wed-hazara-united",
         "status": "scheduled"
       },
       {
@@ -4608,7 +4440,7 @@
         "date": "2027-03-24",
         "time": "19:00",
         "court": 2,
-        "homeTeam": "wed-goldlink-up",
+        "homeTeam": "wed-kuq-e-zi",
         "awayTeam": "wed-xaywan",
         "status": "scheduled"
       },
@@ -4620,8 +4452,8 @@
         "date": "2027-03-24",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "wed-king-adl",
-        "awayTeam": "wed-kuq-e-zi",
+        "homeTeam": "wed-ibiza",
+        "awayTeam": "wed-goldlink-up",
         "status": "scheduled"
       },
       {
@@ -4670,18 +4502,6 @@
         "court": 1,
         "homeTeam": "wed-umoja-stars",
         "awayTeam": "wed-afg",
-        "status": "scheduled"
-      },
-      {
-        "id": "211af171-2ef0-4d9e-b188-c0a6e55fee28",
-        "night": "wednesday",
-        "division": "A",
-        "round": 20,
-        "date": "2027-03-24",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-buckle-city",
-        "awayTeam": "wed-ibiza",
         "status": "scheduled"
       },
       {
@@ -4752,8 +4572,8 @@
         "date": "2027-03-31",
         "time": "20:20",
         "court": 2,
-        "homeTeam": "wed-ghazni-united",
-        "awayTeam": "wed-rinnai",
+        "homeTeam": "wed-rinnai",
+        "awayTeam": "wed-mts-fc",
         "status": "scheduled"
       },
       {
@@ -4764,20 +4584,8 @@
         "date": "2027-03-31",
         "time": "21:00",
         "court": 1,
-        "homeTeam": "wed-umoja-stars",
-        "awayTeam": "wed-king-adl",
-        "status": "scheduled"
-      },
-      {
-        "id": "7472e4d6-dbac-4512-bb29-111fd52ef74e",
-        "night": "wednesday",
-        "division": "A",
-        "round": 21,
-        "date": "2027-03-31",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-buckle-city",
-        "awayTeam": "wed-mts-fc",
+        "homeTeam": "wed-ghazni-united",
+        "awayTeam": "wed-umoja-stars",
         "status": "scheduled"
       },
       {
@@ -4800,8 +4608,8 @@
         "date": "2027-04-07",
         "time": "19:00",
         "court": 2,
-        "homeTeam": "wed-mts-fc",
-        "awayTeam": "wed-xaywan",
+        "homeTeam": "wed-xaywan",
+        "awayTeam": "wed-mts-fc",
         "status": "scheduled"
       },
       {
@@ -4836,20 +4644,20 @@
         "date": "2027-04-07",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-afg",
-        "awayTeam": "wed-king-adl",
+        "homeTeam": "wed-wildcats",
+        "awayTeam": "wed-afg",
         "status": "scheduled"
       },
       {
-        "id": "0bf5f0b1-ca0b-4424-96ff-2b965bfd8ddb",
+        "id": "ecd6b996-d428-486f-9790-4356a357eb2c",
         "night": "wednesday",
         "division": "A",
         "round": 22,
         "date": "2027-04-07",
         "time": "20:20",
         "court": 2,
-        "homeTeam": "wed-wildcats",
-        "awayTeam": "wed-buckle-city",
+        "homeTeam": "wed-ibiza",
+        "awayTeam": "wed-hazara-united",
         "status": "scheduled"
       },
       {
@@ -4862,18 +4670,6 @@
         "court": 1,
         "homeTeam": "wed-goldlink-up",
         "awayTeam": "wed-umoja-stars",
-        "status": "scheduled"
-      },
-      {
-        "id": "ecd6b996-d428-486f-9790-4356a357eb2c",
-        "night": "wednesday",
-        "division": "A",
-        "round": 22,
-        "date": "2027-04-07",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-ibiza",
-        "awayTeam": "wed-hazara-united",
         "status": "scheduled"
       },
       {
@@ -4896,8 +4692,8 @@
         "date": "2027-04-14",
         "time": "19:00",
         "court": 2,
-        "homeTeam": "wed-pops",
-        "awayTeam": "wed-mts-fc",
+        "homeTeam": "wed-mts-fc",
+        "awayTeam": "wed-pops",
         "status": "scheduled"
       },
       {
@@ -4909,7 +4705,7 @@
         "time": "19:40",
         "court": 1,
         "homeTeam": "wed-dream-team",
-        "awayTeam": "wed-buckle-city",
+        "awayTeam": "wed-wildcats",
         "status": "scheduled"
       },
       {
@@ -4961,18 +4757,6 @@
         "status": "scheduled"
       },
       {
-        "id": "ac68b089-a684-4926-9946-ba6fbf3d657c",
-        "night": "wednesday",
-        "division": "A",
-        "round": 23,
-        "date": "2027-04-14",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-king-adl",
-        "awayTeam": "wed-wildcats",
-        "status": "scheduled"
-      },
-      {
         "id": "9e85b838-bde1-4fbf-8725-6829aed97521",
         "night": "wednesday",
         "division": "A",
@@ -4981,7 +4765,7 @@
         "time": "19:00",
         "court": 1,
         "homeTeam": "wed-goldlink-up",
-        "awayTeam": "wed-kuq-e-zi",
+        "awayTeam": "wed-ibiza",
         "status": "scheduled"
       },
       {
@@ -5004,8 +4788,8 @@
         "date": "2027-04-21",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "wed-wildcats",
-        "awayTeam": "wed-afg",
+        "homeTeam": "wed-ghazni-united",
+        "awayTeam": "wed-rinnai",
         "status": "scheduled"
       },
       {
@@ -5016,8 +4800,8 @@
         "date": "2027-04-21",
         "time": "19:40",
         "court": 2,
-        "homeTeam": "wed-ghazni-united",
-        "awayTeam": "wed-buckle-city",
+        "homeTeam": "wed-afg",
+        "awayTeam": "wed-kuq-e-zi",
         "status": "scheduled"
       },
       {
@@ -5028,7 +4812,7 @@
         "date": "2027-04-21",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-ibiza",
+        "homeTeam": "wed-wildcats",
         "awayTeam": "wed-pops",
         "status": "scheduled"
       },
@@ -5057,18 +4841,6 @@
         "status": "scheduled"
       },
       {
-        "id": "4a989708-9de5-4120-b908-9cd551059cf4",
-        "night": "wednesday",
-        "division": "A",
-        "round": 24,
-        "date": "2027-04-21",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-rinnai",
-        "awayTeam": "wed-king-adl",
-        "status": "scheduled"
-      },
-      {
         "id": "7c026b21-8459-4e5f-8c61-b8dcc18f7147",
         "night": "wednesday",
         "division": "A",
@@ -5076,8 +4848,8 @@
         "date": "2027-04-28",
         "time": "19:00",
         "court": 1,
-        "homeTeam": "wed-goldlink-up",
-        "awayTeam": "wed-mts-fc",
+        "homeTeam": "wed-afg",
+        "awayTeam": "wed-goldlink-up",
         "status": "scheduled"
       },
       {
@@ -5112,8 +4884,8 @@
         "date": "2027-04-28",
         "time": "19:40",
         "court": 2,
-        "homeTeam": "wed-king-adl",
-        "awayTeam": "wed-ghazni-united",
+        "homeTeam": "wed-ghazni-united",
+        "awayTeam": "wed-mts-fc",
         "status": "scheduled"
       },
       {
@@ -5129,15 +4901,15 @@
         "status": "scheduled"
       },
       {
-        "id": "fc32aa3e-cc0a-4368-97a0-278234f50587",
+        "id": "200cbd83-f112-49fa-96db-6c24edb065b4",
         "night": "wednesday",
         "division": "A",
         "round": 25,
         "date": "2027-04-28",
         "time": "20:20",
         "court": 2,
-        "homeTeam": "wed-afg",
-        "awayTeam": "wed-buckle-city",
+        "homeTeam": "wed-wildcats",
+        "awayTeam": "wed-rinnai",
         "status": "scheduled"
       },
       {
@@ -5153,18 +4925,6 @@
         "status": "scheduled"
       },
       {
-        "id": "200cbd83-f112-49fa-96db-6c24edb065b4",
-        "night": "wednesday",
-        "division": "A",
-        "round": 25,
-        "date": "2027-04-28",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-wildcats",
-        "awayTeam": "wed-rinnai",
-        "status": "scheduled"
-      },
-      {
         "id": "1fc859bb-e6c9-4812-a16b-7b3fdbe2429f",
         "night": "wednesday",
         "division": "A",
@@ -5172,8 +4932,8 @@
         "date": "2027-05-05",
         "time": "19:00",
         "court": 1,
-        "homeTeam": "wed-hazara-united",
-        "awayTeam": "wed-misfits",
+        "homeTeam": "wed-afg",
+        "awayTeam": "wed-wildcats",
         "status": "scheduled"
       },
       {
@@ -5208,8 +4968,8 @@
         "date": "2027-05-05",
         "time": "19:40",
         "court": 2,
-        "homeTeam": "wed-goldlink-up",
-        "awayTeam": "wed-king-adl",
+        "homeTeam": "wed-misfits",
+        "awayTeam": "wed-goldlink-up",
         "status": "scheduled"
       },
       {
@@ -5221,7 +4981,7 @@
         "time": "20:20",
         "court": 1,
         "homeTeam": "wed-rinnai",
-        "awayTeam": "wed-afg",
+        "awayTeam": "wed-hazara-united",
         "status": "scheduled"
       },
       {
@@ -5245,402 +5005,6 @@
         "time": "21:00",
         "court": 1,
         "homeTeam": "wed-ibiza",
-        "awayTeam": "wed-umoja-stars",
-        "status": "scheduled"
-      },
-      {
-        "id": "23c43541-145e-4929-8d60-db6b50ca2464",
-        "night": "wednesday",
-        "division": "A",
-        "round": 26,
-        "date": "2027-05-05",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-buckle-city",
-        "awayTeam": "wed-wildcats",
-        "status": "scheduled"
-      },
-      {
-        "id": "20753d35-519b-4e26-9052-26ec59c0b057",
-        "night": "wednesday",
-        "division": "A",
-        "round": 27,
-        "date": "2027-05-12",
-        "time": "19:00",
-        "court": 1,
-        "homeTeam": "wed-misfits",
-        "awayTeam": "wed-dream-team",
-        "status": "scheduled"
-      },
-      {
-        "id": "7a7453bf-6d57-402d-823a-5202ae0130b4",
-        "night": "wednesday",
-        "division": "A",
-        "round": 27,
-        "date": "2027-05-12",
-        "time": "19:00",
-        "court": 2,
-        "homeTeam": "wed-kuq-e-zi",
-        "awayTeam": "wed-xaywan",
-        "status": "scheduled"
-      },
-      {
-        "id": "01c47a1a-c45d-4769-9ae5-e12b1cfb802b",
-        "night": "wednesday",
-        "division": "A",
-        "round": 27,
-        "date": "2027-05-12",
-        "time": "19:40",
-        "court": 1,
-        "homeTeam": "wed-afg",
-        "awayTeam": "wed-goldlink-up",
-        "status": "scheduled"
-      },
-      {
-        "id": "bf788032-e281-4041-91c3-f2aa42a7b9bc",
-        "night": "wednesday",
-        "division": "A",
-        "round": 27,
-        "date": "2027-05-12",
-        "time": "19:40",
-        "court": 2,
-        "homeTeam": "wed-mts-fc",
-        "awayTeam": "wed-ibiza",
-        "status": "scheduled"
-      },
-      {
-        "id": "30dd8b38-9873-4b96-8a35-b69fc81e8251",
-        "night": "wednesday",
-        "division": "A",
-        "round": 27,
-        "date": "2027-05-12",
-        "time": "20:20",
-        "court": 1,
-        "homeTeam": "wed-buckle-city",
-        "awayTeam": "wed-rinnai",
-        "status": "scheduled"
-      },
-      {
-        "id": "1ce802c3-b29a-43df-b3e6-a4a4591e0cc3",
-        "night": "wednesday",
-        "division": "A",
-        "round": 27,
-        "date": "2027-05-12",
-        "time": "20:20",
-        "court": 2,
-        "homeTeam": "wed-wildcats",
-        "awayTeam": "wed-ghazni-united",
-        "status": "scheduled"
-      },
-      {
-        "id": "8d842997-f38a-462b-8f41-0c3c8246f624",
-        "night": "wednesday",
-        "division": "A",
-        "round": 27,
-        "date": "2027-05-12",
-        "time": "21:00",
-        "court": 1,
-        "homeTeam": "wed-umoja-stars",
-        "awayTeam": "wed-pops",
-        "status": "scheduled"
-      },
-      {
-        "id": "270ca79c-c5a4-4526-b70e-df79b25d243f",
-        "night": "wednesday",
-        "division": "A",
-        "round": 27,
-        "date": "2027-05-12",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-hazara-united",
-        "awayTeam": "wed-king-adl",
-        "status": "scheduled"
-      },
-      {
-        "id": "f9330fbb-0fd9-4362-aa54-498ea3dd773e",
-        "night": "wednesday",
-        "division": "A",
-        "round": 28,
-        "date": "2027-05-19",
-        "time": "19:00",
-        "court": 1,
-        "homeTeam": "wed-dream-team",
-        "awayTeam": "wed-wildcats",
-        "status": "scheduled"
-      },
-      {
-        "id": "1ac001b4-9970-414f-82b3-b2decb45e6c7",
-        "night": "wednesday",
-        "division": "A",
-        "round": 28,
-        "date": "2027-05-19",
-        "time": "19:00",
-        "court": 2,
-        "homeTeam": "wed-hazara-united",
-        "awayTeam": "wed-buckle-city",
-        "status": "scheduled"
-      },
-      {
-        "id": "a24969d8-3e85-4897-9d68-20e18441fc18",
-        "night": "wednesday",
-        "division": "A",
-        "round": 28,
-        "date": "2027-05-19",
-        "time": "19:40",
-        "court": 1,
-        "homeTeam": "wed-kuq-e-zi",
-        "awayTeam": "wed-afg",
-        "status": "scheduled"
-      },
-      {
-        "id": "5c84aa02-d325-4d75-b02c-1b9a33943cf6",
-        "night": "wednesday",
-        "division": "A",
-        "round": 28,
-        "date": "2027-05-19",
-        "time": "19:40",
-        "court": 2,
-        "homeTeam": "wed-misfits",
-        "awayTeam": "wed-rinnai",
-        "status": "scheduled"
-      },
-      {
-        "id": "071a783f-5c42-4be0-9dd7-03fd08ed5be9",
-        "night": "wednesday",
-        "division": "A",
-        "round": 28,
-        "date": "2027-05-19",
-        "time": "20:20",
-        "court": 1,
-        "homeTeam": "wed-pops",
-        "awayTeam": "wed-king-adl",
-        "status": "scheduled"
-      },
-      {
-        "id": "f1c271e8-f6a9-4ebf-8463-bb247d21aacb",
-        "night": "wednesday",
-        "division": "A",
-        "round": 28,
-        "date": "2027-05-19",
-        "time": "20:20",
-        "court": 2,
-        "homeTeam": "wed-xaywan",
-        "awayTeam": "wed-mts-fc",
-        "status": "scheduled"
-      },
-      {
-        "id": "98dbc672-3967-480c-95bc-8f90f7f1dbdb",
-        "night": "wednesday",
-        "division": "A",
-        "round": 28,
-        "date": "2027-05-19",
-        "time": "21:00",
-        "court": 1,
-        "homeTeam": "wed-ibiza",
-        "awayTeam": "wed-goldlink-up",
-        "status": "scheduled"
-      },
-      {
-        "id": "7d031e7a-ac5a-4815-9278-92c86ace2ed6",
-        "night": "wednesday",
-        "division": "A",
-        "round": 28,
-        "date": "2027-05-19",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-ghazni-united",
-        "awayTeam": "wed-umoja-stars",
-        "status": "scheduled"
-      },
-      {
-        "id": "f3f9a816-6375-46d8-b70f-90851de6b0dc",
-        "night": "wednesday",
-        "division": "A",
-        "round": 29,
-        "date": "2027-05-26",
-        "time": "19:00",
-        "court": 1,
-        "homeTeam": "wed-dream-team",
-        "awayTeam": "wed-pops",
-        "status": "scheduled"
-      },
-      {
-        "id": "0ecf4a98-edb3-447a-bed3-ae4367cb0218",
-        "night": "wednesday",
-        "division": "A",
-        "round": 29,
-        "date": "2027-05-26",
-        "time": "19:00",
-        "court": 2,
-        "homeTeam": "wed-misfits",
-        "awayTeam": "wed-goldlink-up",
-        "status": "scheduled"
-      },
-      {
-        "id": "fec29b12-33c4-4483-b3e9-b9510d5c7ef3",
-        "night": "wednesday",
-        "division": "A",
-        "round": 29,
-        "date": "2027-05-26",
-        "time": "19:40",
-        "court": 1,
-        "homeTeam": "wed-hazara-united",
-        "awayTeam": "wed-kuq-e-zi",
-        "status": "scheduled"
-      },
-      {
-        "id": "cd6267ec-cf93-41fe-8283-c70529b9f557",
-        "night": "wednesday",
-        "division": "A",
-        "round": 29,
-        "date": "2027-05-26",
-        "time": "19:40",
-        "court": 2,
-        "homeTeam": "wed-ibiza",
-        "awayTeam": "wed-wildcats",
-        "status": "scheduled"
-      },
-      {
-        "id": "324bea63-42c7-43f2-bb40-3068108332b3",
-        "night": "wednesday",
-        "division": "A",
-        "round": 29,
-        "date": "2027-05-26",
-        "time": "20:20",
-        "court": 1,
-        "homeTeam": "wed-xaywan",
-        "awayTeam": "wed-afg",
-        "status": "scheduled"
-      },
-      {
-        "id": "0688e6f8-384f-40e0-b40c-a3dd7b829a7e",
-        "night": "wednesday",
-        "division": "A",
-        "round": 29,
-        "date": "2027-05-26",
-        "time": "20:20",
-        "court": 2,
-        "homeTeam": "wed-buckle-city",
-        "awayTeam": "wed-ghazni-united",
-        "status": "scheduled"
-      },
-      {
-        "id": "57c17f19-aebd-46ad-9033-639398559403",
-        "night": "wednesday",
-        "division": "A",
-        "round": 29,
-        "date": "2027-05-26",
-        "time": "21:00",
-        "court": 1,
-        "homeTeam": "wed-rinnai",
-        "awayTeam": "wed-umoja-stars",
-        "status": "scheduled"
-      },
-      {
-        "id": "9fc0796b-99e4-4352-9a8a-329bad6b88a3",
-        "night": "wednesday",
-        "division": "A",
-        "round": 29,
-        "date": "2027-05-26",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-king-adl",
-        "awayTeam": "wed-mts-fc",
-        "status": "scheduled"
-      },
-      {
-        "id": "481a585e-4a60-46bd-9074-e14761d45354",
-        "night": "wednesday",
-        "division": "A",
-        "round": 30,
-        "date": "2027-06-02",
-        "time": "19:00",
-        "court": 1,
-        "homeTeam": "wed-kuq-e-zi",
-        "awayTeam": "wed-dream-team",
-        "status": "scheduled"
-      },
-      {
-        "id": "5d7cf6e2-bb78-4f03-8213-37203ad7c843",
-        "night": "wednesday",
-        "division": "A",
-        "round": 30,
-        "date": "2027-06-02",
-        "time": "19:00",
-        "court": 2,
-        "homeTeam": "wed-buckle-city",
-        "awayTeam": "wed-misfits",
-        "status": "scheduled"
-      },
-      {
-        "id": "cccf48d2-8945-4b06-ba18-daf00ec94f8a",
-        "night": "wednesday",
-        "division": "A",
-        "round": 30,
-        "date": "2027-06-02",
-        "time": "19:40",
-        "court": 1,
-        "homeTeam": "wed-mts-fc",
-        "awayTeam": "wed-pops",
-        "status": "scheduled"
-      },
-      {
-        "id": "3b49b1b0-ca7b-4d7e-909d-0f66bd45f04c",
-        "night": "wednesday",
-        "division": "A",
-        "round": 30,
-        "date": "2027-06-02",
-        "time": "19:40",
-        "court": 2,
-        "homeTeam": "wed-afg",
-        "awayTeam": "wed-wildcats",
-        "status": "scheduled"
-      },
-      {
-        "id": "28fb7983-38e6-4292-9002-c0916a38c5e4",
-        "night": "wednesday",
-        "division": "A",
-        "round": 30,
-        "date": "2027-06-02",
-        "time": "20:20",
-        "court": 1,
-        "homeTeam": "wed-goldlink-up",
-        "awayTeam": "wed-ghazni-united",
-        "status": "scheduled"
-      },
-      {
-        "id": "828361a0-482f-4b6f-bb2b-fd35d1e5ea25",
-        "night": "wednesday",
-        "division": "A",
-        "round": 30,
-        "date": "2027-06-02",
-        "time": "20:20",
-        "court": 2,
-        "homeTeam": "wed-king-adl",
-        "awayTeam": "wed-ibiza",
-        "status": "scheduled"
-      },
-      {
-        "id": "7391bf77-e2e0-4414-a253-868f378aee31",
-        "night": "wednesday",
-        "division": "A",
-        "round": 30,
-        "date": "2027-06-02",
-        "time": "21:00",
-        "court": 1,
-        "homeTeam": "wed-rinnai",
-        "awayTeam": "wed-hazara-united",
-        "status": "scheduled"
-      },
-      {
-        "id": "843fd3c3-5596-4a74-b7f3-a0e5b7f242d7",
-        "night": "wednesday",
-        "division": "A",
-        "round": 30,
-        "date": "2027-06-02",
-        "time": "21:00",
-        "court": 2,
-        "homeTeam": "wed-xaywan",
         "awayTeam": "wed-umoja-stars",
         "status": "scheduled"
       }

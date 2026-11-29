@@ -1,0 +1,383 @@
+{
+  "applied": true,
+  "activeTeams": 14,
+  "matchesPerActiveTeam": 26,
+  "retainedPlayedGames": 40,
+  "newResults": 0,
+  "futureGames": 147,
+  "publishedGamesIncludingWithdrawnHistory": 187,
+  "cancellations": 53,
+  "pastPairCorrections": 0,
+  "futureUpdates": 53,
+  "maxPairMeetings": 2,
+  "singleMeetingPairs": [
+    [
+      "Misfits",
+      "Umoja Stars"
+    ],
+    [
+      "Ibiza",
+      "Pops"
+    ],
+    [
+      "Pops",
+      "Dream Team"
+    ],
+    [
+      "Kuq E Zi",
+      "AFG"
+    ]
+  ],
+  "lastWednesday": "2027-05-05",
+  "homeAway": [
+    {
+      "team": "AFG",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 4,
+      "kickoffs": {
+        "19:00": 11,
+        "19:40": 6,
+        "20:20": 7,
+        "21:00": 2
+      }
+    },
+    {
+      "team": "Dream Team",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 3,
+      "kickoffs": {
+        "19:00": 9,
+        "19:40": 14,
+        "20:20": 1,
+        "21:00": 2
+      }
+    },
+    {
+      "team": "Ghazni United",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 4,
+      "kickoffs": {
+        "19:40": 12,
+        "20:20": 12,
+        "21:00": 2
+      }
+    },
+    {
+      "team": "Goldlink Up",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 4,
+      "kickoffs": {
+        "19:00": 7,
+        "19:40": 7,
+        "20:20": 8,
+        "21:00": 4
+      }
+    },
+    {
+      "team": "Ibiza",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 3,
+      "kickoffs": {
+        "19:00": 11,
+        "19:40": 6,
+        "20:20": 7,
+        "21:00": 2
+      }
+    },
+    {
+      "team": "Kawsar FC",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 4,
+      "kickoffs": {
+        "19:00": 7,
+        "19:40": 3,
+        "20:20": 12,
+        "21:00": 4
+      }
+    },
+    {
+      "team": "Kuq E Zi",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 2,
+      "kickoffs": {
+        "19:00": 9,
+        "19:40": 8,
+        "20:20": 7,
+        "21:00": 2
+      }
+    },
+    {
+      "team": "MTS FC",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 2,
+      "kickoffs": {
+        "19:00": 9,
+        "19:40": 5,
+        "20:20": 9,
+        "21:00": 3
+      }
+    },
+    {
+      "team": "Misfits",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 3,
+      "kickoffs": {
+        "19:00": 10,
+        "19:40": 6,
+        "20:20": 7,
+        "21:00": 3
+      }
+    },
+    {
+      "team": "Pops",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 2,
+      "kickoffs": {
+        "19:00": 10,
+        "19:40": 7,
+        "20:20": 7,
+        "21:00": 2
+      }
+    },
+    {
+      "team": "Rinnai",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 4,
+      "kickoffs": {
+        "19:40": 14,
+        "20:20": 10,
+        "21:00": 2
+      }
+    },
+    {
+      "team": "Umoja Stars",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 4,
+      "kickoffs": {
+        "21:00": 26
+      }
+    },
+    {
+      "team": "Wildcats",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 3,
+      "kickoffs": {
+        "19:00": 8,
+        "19:40": 5,
+        "20:20": 9,
+        "21:00": 4
+      }
+    },
+    {
+      "team": "Xaywan",
+      "games": 26,
+      "home": 13,
+      "away": 13,
+      "maxStreak": 3,
+      "kickoffs": {
+        "19:00": 9,
+        "19:40": 9,
+        "20:20": 5,
+        "21:00": 3
+      }
+    }
+  ],
+  "changedFixtureIds": [
+    "563010e1-6d8e-46b8-81bf-2873aec632ef",
+    "d453af80-e152-4731-b91e-998a9efc71e9",
+    "c2114b41-27ce-463e-8fb8-6d61626b7555",
+    "ae42eb61-f8f5-4d11-beab-f2fe7654ef2a",
+    "88dbdb61-2607-4c31-b560-0155b3f3bcc8",
+    "fc57313e-7f20-412c-9dab-60b9466aa916",
+    "4c754f54-88ad-4f49-8357-96036e3f57f8",
+    "1fccbbd1-a17d-4526-ae21-7b85c3bcf7f6",
+    "90e1ad4e-ba87-444f-a043-701faac49180",
+    "f0eaaa17-db74-45c1-b596-fe00275ef7db",
+    "da1437ac-a241-482c-97c9-3a17613f7204",
+    "c36da8f2-6510-4b65-8032-490685629072",
+    "83b3127c-431d-4f83-bdce-65a3a36ff467",
+    "cf164c1d-68d7-4156-8be8-3c08ee3c5519",
+    "2d2d03ee-4b69-4b4d-bb4c-17aaee804747",
+    "c895c938-17ab-48fb-b878-17916096dbf8",
+    "48968806-59fa-480a-9290-c537c92e0a7a",
+    "cfca92d9-beb0-4986-9ca3-24c0de8ccb78",
+    "fd77a8cc-b1cf-49ed-b43e-2aa45be9c308",
+    "92aa98b6-0178-4576-a492-4d2e52839d1a",
+    "90a1123e-41f6-4289-89ce-fe895af39774",
+    "09b1a79c-d370-4e1a-943d-bd010829bd87",
+    "de775aeb-74dd-4c31-b813-2c2151f71f20",
+    "8114b32b-71e3-4b51-8d3c-a83860f02e3b",
+    "6f36e609-49ef-4b36-91bf-91fc748a6852",
+    "f27096ec-fb40-45e1-8a27-5978b9a87764",
+    "10300b22-f16d-4368-9174-6261c6f349c3",
+    "b0fbb4e3-2c85-427e-98d5-0f9530f90867",
+    "8ea47029-2f81-4506-926d-dc9e16f4a809",
+    "b34d497d-6bcc-464f-8ba7-4b8620043e23",
+    "bda97b2d-5196-4025-b7b6-1286019044a3",
+    "61ba3021-fc12-4087-aa4a-52efed5c1adc",
+    "f968b731-4505-4e58-af0f-137ff6e8b5e0",
+    "62111ee9-e170-481a-a470-b00ac74fe22e",
+    "2fb033a3-9ed7-461a-b320-91b8d5342885",
+    "ef242b1e-2066-4149-a41e-25187153ef0a",
+    "91ea2709-71d1-45f3-b2ff-edfaa120000b",
+    "51cfd885-f244-438e-b464-f7e52f023547",
+    "b96677aa-b577-403e-9fd6-189d3c5fe25c",
+    "077a0947-9191-4402-9610-cb67e6362070",
+    "ec4fe51b-4516-465b-afcb-56a7df9d8f7e",
+    "eb15f5b9-9388-484a-8720-13cd1b5e6483",
+    "85f27e31-6eef-4c99-91eb-5649cd4a7cb9",
+    "3ce626b5-7c76-40af-bf49-28708a8cf637",
+    "918ec0ba-35ca-4d35-8487-4084e9f8ed35",
+    "90f4477e-d185-4e28-b734-da75930a6e43",
+    "9b6faf10-5594-45ec-bd03-fe88b365c84d",
+    "0c69952a-df7f-43a4-a49d-1632f1d3b1e8",
+    "cea2308a-6505-4c9c-a703-98270d76366b",
+    "dcc763db-9ae3-41c7-9530-18d4f58eb164",
+    "211af171-2ef0-4d9e-b188-c0a6e55fee28",
+    "e7ac44a7-44e7-4fa6-9475-4b395adbf43f",
+    "55005c3f-2173-4e3f-814f-abc88f2f6f68",
+    "7472e4d6-dbac-4512-bb29-111fd52ef74e",
+    "08609990-6cae-41c4-b6ed-b0d5a7fe75cb",
+    "31f0d916-f045-43f0-b3d6-03344523788c",
+    "0bf5f0b1-ca0b-4424-96ff-2b965bfd8ddb",
+    "ecd6b996-d428-486f-9790-4356a357eb2c",
+    "608bd35f-7bde-44dc-af2a-a07dc68167a5",
+    "241224ee-d28e-4b0c-8296-4997d492b868",
+    "ac68b089-a684-4926-9946-ba6fbf3d657c",
+    "9e85b838-bde1-4fbf-8725-6829aed97521",
+    "3bfa2d09-9379-465f-a7a0-8861db6c8e13",
+    "061e786f-dce9-44b0-b369-e302135f2e26",
+    "2e750206-de8f-4a3e-b2a8-dac9bb1551c9",
+    "4a989708-9de5-4120-b908-9cd551059cf4",
+    "7c026b21-8459-4e5f-8c61-b8dcc18f7147",
+    "245b229a-66d5-4bed-ad39-77d0add6d735",
+    "fc32aa3e-cc0a-4368-97a0-278234f50587",
+    "200cbd83-f112-49fa-96db-6c24edb065b4",
+    "1fc859bb-e6c9-4812-a16b-7b3fdbe2429f",
+    "50cea693-be06-4966-9c21-52450e069bab",
+    "5fd6aa57-6b0d-4957-9b5b-a12cad0f22f1",
+    "23c43541-145e-4929-8d60-db6b50ca2464",
+    "20753d35-519b-4e26-9052-26ec59c0b057",
+    "7a7453bf-6d57-402d-823a-5202ae0130b4",
+    "01c47a1a-c45d-4769-9ae5-e12b1cfb802b",
+    "bf788032-e281-4041-91c3-f2aa42a7b9bc",
+    "30dd8b38-9873-4b96-8a35-b69fc81e8251",
+    "1ce802c3-b29a-43df-b3e6-a4a4591e0cc3",
+    "8d842997-f38a-462b-8f41-0c3c8246f624",
+    "270ca79c-c5a4-4526-b70e-df79b25d243f",
+    "f9330fbb-0fd9-4362-aa54-498ea3dd773e",
+    "1ac001b4-9970-414f-82b3-b2decb45e6c7",
+    "a24969d8-3e85-4897-9d68-20e18441fc18",
+    "5c84aa02-d325-4d75-b02c-1b9a33943cf6",
+    "071a783f-5c42-4be0-9dd7-03fd08ed5be9",
+    "f1c271e8-f6a9-4ebf-8463-bb247d21aacb",
+    "98dbc672-3967-480c-95bc-8f90f7f1dbdb",
+    "7d031e7a-ac5a-4815-9278-92c86ace2ed6",
+    "f3f9a816-6375-46d8-b70f-90851de6b0dc",
+    "0ecf4a98-edb3-447a-bed3-ae4367cb0218",
+    "fec29b12-33c4-4483-b3e9-b9510d5c7ef3",
+    "cd6267ec-cf93-41fe-8283-c70529b9f557",
+    "324bea63-42c7-43f2-bb40-3068108332b3",
+    "0688e6f8-384f-40e0-b40c-a3dd7b829a7e",
+    "57c17f19-aebd-46ad-9033-639398559403",
+    "9fc0796b-99e4-4352-9a8a-329bad6b88a3",
+    "481a585e-4a60-46bd-9074-e14761d45354",
+    "5d7cf6e2-bb78-4f03-8213-37203ad7c843",
+    "cccf48d2-8945-4b06-ba18-daf00ec94f8a",
+    "3b49b1b0-ca7b-4d7e-909d-0f66bd45f04c",
+    "28fb7983-38e6-4292-9002-c0916a38c5e4",
+    "828361a0-482f-4b6f-bb2b-fd35d1e5ea25",
+    "7391bf77-e2e0-4414-a253-868f378aee31",
+    "843fd3c3-5596-4a74-b7f3-a0e5b7f242d7"
+  ],
+  "nextRound": [
+    {
+      "date": "2026-12-02",
+      "time": "19:00",
+      "court": 1,
+      "home": "Kawsar FC",
+      "away": "Ibiza"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "19:00",
+      "court": 2,
+      "home": "Pops",
+      "away": "AFG"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "19:40",
+      "court": 1,
+      "home": "Goldlink Up",
+      "away": "Rinnai"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "19:40",
+      "court": 2,
+      "home": "MTS FC",
+      "away": "Xaywan"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "20:20",
+      "court": 1,
+      "home": "Wildcats",
+      "away": "Kuq E Zi"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "20:20",
+      "court": 2,
+      "home": "Ghazni United",
+      "away": "Misfits"
+    },
+    {
+      "date": "2026-12-02",
+      "time": "21:00",
+      "court": 1,
+      "home": "Umoja Stars",
+      "away": "Dream Team"
+    }
+  ],
+  "teamWithdrawals": [
+    "Buckle City",
+    "King ADL"
+  ],
+  "changedFixtureRows": 106,
+  "preservedExistingResultsAcrossBothNights": 87,
+  "lastRegularSeasonDate": "2027-05-05",
+  "firstFutureDate": "2026-12-02",
+  "homeAwayNote": "All remaining teams 13 home/13 away; maximum streak four.",
+  "softExceptions": "Three future soft-avoid occurrences, all unavoidable against 21:00-only Umoja: Ghazni twice and Pops once.",
+  "sharedSeasonEndUnchanged": true,
+  "transactionId": 1863,
+  "verification": "Anonymous production readback matches all 187 published Wednesday fixtures and two exact withdrawals. All 87 existing results, Monday data and private preferences preserved. Application standings match the preview: 14 active/eligible teams, five played each, unchanged points/goals; 26 matches each and 21 seven-game future rounds through 5 May. Snapshot validation/check passed."
+}
