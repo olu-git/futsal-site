@@ -1012,7 +1012,9 @@
         "court": 1,
         "homeTeam": "mon-misfits",
         "awayTeam": "mon-wildcats",
-        "status": "scheduled"
+        "homeScore": 2,
+        "awayScore": 10,
+        "status": "completed"
       },
       {
         "id": "9ece89b6-6591-4692-bb31-6c0735bd4199",
@@ -1024,7 +1026,9 @@
         "court": 2,
         "homeTeam": "mon-goldlink-up",
         "awayTeam": "mon-xaywan",
-        "status": "scheduled"
+        "homeScore": 5,
+        "awayScore": 1,
+        "status": "completed"
       },
       {
         "id": "148babf4-93a6-4a13-875e-8c28e34ad806",
@@ -1036,7 +1040,9 @@
         "court": 1,
         "homeTeam": "mon-blue-dragons",
         "awayTeam": "mon-kroos-kontrol",
-        "status": "scheduled"
+        "homeScore": 1,
+        "awayScore": 10,
+        "status": "completed"
       },
       {
         "id": "a46df395-0ddb-4dce-bc4c-c42398c65ccf",
@@ -1048,7 +1054,9 @@
         "court": 2,
         "homeTeam": "mon-black-magic",
         "awayTeam": "mon-ghazni-united",
-        "status": "scheduled"
+        "homeScore": 5,
+        "awayScore": 8,
+        "status": "completed"
       },
       {
         "id": "91fcbb8f-9d3c-4635-87e6-f14b88c61834",
@@ -1060,7 +1068,9 @@
         "court": 1,
         "homeTeam": "mon-king-adl",
         "awayTeam": "mon-salvos",
-        "status": "scheduled"
+        "homeScore": 2,
+        "awayScore": 6,
+        "status": "completed"
       },
       {
         "id": "mon-2026-s2-r7-2100-c2",
@@ -1072,7 +1082,9 @@
         "court": 2,
         "homeTeam": "mon-hakims-team",
         "awayTeam": "mon-afg",
-        "status": "scheduled"
+        "homeScore": 5,
+        "awayScore": 7,
+        "status": "completed"
       },
       {
         "id": "ca3375a0-bb3d-4479-b2bf-39001fa553cf",
@@ -1084,7 +1096,9 @@
         "court": 2,
         "homeTeam": "mon-nassaji-fc",
         "awayTeam": "mon-jaghori-fc",
-        "status": "scheduled"
+        "homeScore": 7,
+        "awayScore": 4,
+        "status": "completed"
       },
       {
         "id": "9a236679-f684-4bb7-a486-4fdfdf9f643a",
