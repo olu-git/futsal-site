@@ -8,6 +8,7 @@ export interface SiteNotice {
   showFrom: string;
   showUntil?: string;
   groupId?: string;
+  keepFixturesVisible?: boolean;
   title: string;
   message: string;
   resumeText: string;

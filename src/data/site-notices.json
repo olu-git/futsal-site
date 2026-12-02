@@ -32,5 +32,16 @@
     "message": "Endeavour Hills Leisure Centre has cancelled our court bookings for Monday 2 and Wednesday 4 November after flooring was damaged during the centre's basketball-ring upgrade. FIS games cannot go ahead on either night.",
     "resumeText": "Games return MONDAY 9 NOVEMBER and WEDNESDAY 11 NOVEMBER.",
     "linkLabel": "View the updated fixtures"
+  },
+  {
+    "id": "late-start-wednesday-2026-12-09",
+    "night": "wednesday",
+    "date": "2026-12-09",
+    "showFrom": "2026-12-03",
+    "keepFixturesVisible": true,
+    "title": "WEDNESDAY 9 DECEMBER: 8 PM START",
+    "message": "An event at Endeavour Hills Leisure Centre will occupy the courts until 8 PM. Our Wednesday games will start at 8 PM and run within the revised 8?10 PM booking.",
+    "resumeText": "Games will have 16-minute halves instead of 18 so six matches can go ahead. Goldlink Up vs MTS FC is postponed due to the venue booking change. A new date will be announced.",
+    "linkLabel": "View Wednesday fixtures"
   }
 ]

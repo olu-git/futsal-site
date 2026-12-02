@@ -3268,7 +3268,9 @@
         "court": 1,
         "homeTeam": "wed-hazara-united",
         "awayTeam": "wed-ibiza",
-        "status": "scheduled"
+        "homeScore": 7,
+        "awayScore": 5,
+        "status": "completed"
       },
       {
         "id": "8aba98e7-44e2-4d7e-b531-2087397d4ac2",
@@ -3280,7 +3282,9 @@
         "court": 2,
         "homeTeam": "wed-pops",
         "awayTeam": "wed-afg",
-        "status": "scheduled"
+        "homeScore": 3,
+        "awayScore": 3,
+        "status": "completed"
       },
       {
         "id": "c2114b41-27ce-463e-8fb8-6d61626b7555",
@@ -3290,9 +3294,11 @@
         "date": "2026-12-02",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "wed-goldlink-up",
+        "homeTeam": "wed-dream-team",
         "awayTeam": "wed-rinnai",
-        "status": "scheduled"
+        "homeScore": 6,
+        "awayScore": 11,
+        "status": "completed"
       },
       {
         "id": "d453af80-e152-4731-b91e-998a9efc71e9",
@@ -3304,7 +3310,9 @@
         "court": 2,
         "homeTeam": "wed-mts-fc",
         "awayTeam": "wed-xaywan",
-        "status": "scheduled"
+        "homeScore": 4,
+        "awayScore": 3,
+        "status": "completed"
       },
       {
         "id": "a1c8f019-b7a5-4b11-bd75-5d085f330736",
@@ -3316,7 +3324,9 @@
         "court": 1,
         "homeTeam": "wed-wildcats",
         "awayTeam": "wed-kuq-e-zi",
-        "status": "scheduled"
+        "homeScore": 8,
+        "awayScore": 11,
+        "status": "completed"
       },
       {
         "id": "d9930373-0b3c-4371-926a-465e1540cb8e",
@@ -3328,7 +3338,9 @@
         "court": 2,
         "homeTeam": "wed-ghazni-united",
         "awayTeam": "wed-misfits",
-        "status": "scheduled"
+        "homeScore": 9,
+        "awayScore": 4,
+        "status": "completed"
       },
       {
         "id": "76974261-5f08-43eb-968d-5aa97a070365",
@@ -3339,19 +3351,21 @@
         "time": "21:00",
         "court": 1,
         "homeTeam": "wed-umoja-stars",
-        "awayTeam": "wed-dream-team",
-        "status": "scheduled"
+        "awayTeam": "wed-goldlink-up",
+        "homeScore": 7,
+        "awayScore": 7,
+        "status": "completed"
       },
       {
-        "id": "ae42eb61-f8f5-4d11-beab-f2fe7654ef2a",
+        "id": "11bda6d9-7fa1-476b-b1ac-34bd784772bc",
         "night": "wednesday",
         "division": "A",
         "round": 7,
         "date": "2026-12-09",
-        "time": "19:00",
+        "time": "20:00",
         "court": 1,
-        "homeTeam": "wed-goldlink-up",
-        "awayTeam": "wed-mts-fc",
+        "homeTeam": "wed-kuq-e-zi",
+        "awayTeam": "wed-rinnai",
         "status": "scheduled"
       },
       {
@@ -3360,7 +3374,7 @@
         "division": "A",
         "round": 7,
         "date": "2026-12-09",
-        "time": "19:00",
+        "time": "20:00",
         "court": 2,
         "homeTeam": "wed-ibiza",
         "awayTeam": "wed-afg",
@@ -3372,7 +3386,7 @@
         "division": "A",
         "round": 7,
         "date": "2026-12-09",
-        "time": "19:40",
+        "time": "20:35",
         "court": 1,
         "homeTeam": "wed-dream-team",
         "awayTeam": "wed-xaywan",
@@ -3384,34 +3398,10 @@
         "division": "A",
         "round": 7,
         "date": "2026-12-09",
-        "time": "19:40",
+        "time": "20:35",
         "court": 2,
         "homeTeam": "wed-pops",
         "awayTeam": "wed-ghazni-united",
-        "status": "scheduled"
-      },
-      {
-        "id": "11bda6d9-7fa1-476b-b1ac-34bd784772bc",
-        "night": "wednesday",
-        "division": "A",
-        "round": 7,
-        "date": "2026-12-09",
-        "time": "20:20",
-        "court": 1,
-        "homeTeam": "wed-kuq-e-zi",
-        "awayTeam": "wed-rinnai",
-        "status": "scheduled"
-      },
-      {
-        "id": "88dbdb61-2607-4c31-b560-0155b3f3bcc8",
-        "night": "wednesday",
-        "division": "A",
-        "round": 7,
-        "date": "2026-12-09",
-        "time": "20:20",
-        "court": 2,
-        "homeTeam": "wed-hazara-united",
-        "awayTeam": "wed-misfits",
         "status": "scheduled"
       },
       {
@@ -3420,10 +3410,22 @@
         "division": "A",
         "round": 7,
         "date": "2026-12-09",
-        "time": "21:00",
+        "time": "21:10",
         "court": 1,
         "homeTeam": "wed-umoja-stars",
         "awayTeam": "wed-wildcats",
+        "status": "scheduled"
+      },
+      {
+        "id": "88dbdb61-2607-4c31-b560-0155b3f3bcc8",
+        "night": "wednesday",
+        "division": "A",
+        "round": 7,
+        "date": "2026-12-09",
+        "time": "21:10",
+        "court": 2,
+        "homeTeam": "wed-hazara-united",
+        "awayTeam": "wed-misfits",
         "status": "scheduled"
       },
       {
@@ -3770,8 +3772,8 @@
         "date": "2027-01-27",
         "time": "19:00",
         "court": 1,
-        "homeTeam": "wed-ibiza",
-        "awayTeam": "wed-kuq-e-zi",
+        "homeTeam": "wed-dream-team",
+        "awayTeam": "wed-ibiza",
         "status": "scheduled"
       },
       {
@@ -3794,7 +3796,7 @@
         "date": "2027-01-27",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "wed-dream-team",
+        "homeTeam": "wed-kuq-e-zi",
         "awayTeam": "wed-rinnai",
         "status": "scheduled"
       },
@@ -4359,7 +4361,7 @@
         "time": "19:00",
         "court": 1,
         "homeTeam": "wed-ibiza",
-        "awayTeam": "wed-dream-team",
+        "awayTeam": "wed-kuq-e-zi",
         "status": "scheduled"
       },
       {
@@ -4430,8 +4432,8 @@
         "date": "2027-03-17",
         "time": "21:00",
         "court": 1,
-        "homeTeam": "wed-umoja-stars",
-        "awayTeam": "wed-kuq-e-zi",
+        "homeTeam": "wed-dream-team",
+        "awayTeam": "wed-umoja-stars",
         "status": "scheduled"
       },
       {
@@ -4646,8 +4648,8 @@
         "date": "2027-04-07",
         "time": "19:40",
         "court": 2,
-        "homeTeam": "wed-rinnai",
-        "awayTeam": "wed-kuq-e-zi",
+        "homeTeam": "wed-goldlink-up",
+        "awayTeam": "wed-rinnai",
         "status": "scheduled"
       },
       {
@@ -4682,7 +4684,7 @@
         "date": "2027-04-07",
         "time": "21:00",
         "court": 1,
-        "homeTeam": "wed-goldlink-up",
+        "homeTeam": "wed-kuq-e-zi",
         "awayTeam": "wed-umoja-stars",
         "status": "scheduled"
       },
