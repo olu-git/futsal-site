@@ -3401,7 +3401,7 @@
         "time": "20:35",
         "court": 2,
         "homeTeam": "wed-pops",
-        "awayTeam": "wed-ghazni-united",
+        "awayTeam": "wed-mts-fc",
         "status": "scheduled"
       },
       {
@@ -4708,8 +4708,8 @@
         "date": "2027-04-14",
         "time": "19:00",
         "court": 2,
-        "homeTeam": "wed-mts-fc",
-        "awayTeam": "wed-pops",
+        "homeTeam": "wed-goldlink-up",
+        "awayTeam": "wed-mts-fc",
         "status": "scheduled"
       },
       {
@@ -4744,8 +4744,8 @@
         "date": "2027-04-14",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-ghazni-united",
-        "awayTeam": "wed-goldlink-up",
+        "homeTeam": "wed-pops",
+        "awayTeam": "wed-ghazni-united",
         "status": "scheduled"
       },
       {
