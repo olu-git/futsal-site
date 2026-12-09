@@ -1,4 +1,4 @@
--- PROPOSAL ONLY: 9 December results, awarded draw and five fixture repairs.
+-- APPLIED RECEIPT: 9 December results, awarded draw and five fixture repairs. DO NOT RERUN.
 BEGIN;
 SET LOCAL lock_timeout='5s';
 LOCK TABLE public.fixtures, public.result_versions, public.fixture_change_sets IN SHARE ROW EXCLUSIVE MODE;
