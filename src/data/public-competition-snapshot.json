@@ -3562,8 +3562,8 @@
         "date": "2026-12-23",
         "time": "19:00",
         "court": 1,
-        "homeTeam": "wed-goldlink-up",
-        "awayTeam": "wed-kuq-e-zi",
+        "homeTeam": "wed-afg",
+        "awayTeam": "wed-dream-team",
         "status": "scheduled"
       },
       {
@@ -3574,8 +3574,8 @@
         "date": "2026-12-23",
         "time": "19:00",
         "court": 2,
-        "homeTeam": "wed-mts-fc",
-        "awayTeam": "wed-misfits",
+        "homeTeam": "wed-pops",
+        "awayTeam": "wed-ibiza",
         "status": "scheduled"
       },
       {
@@ -3586,8 +3586,8 @@
         "date": "2026-12-23",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "wed-afg",
-        "awayTeam": "wed-dream-team",
+        "homeTeam": "wed-misfits",
+        "awayTeam": "wed-goldlink-up",
         "status": "scheduled"
       },
       {
@@ -3598,8 +3598,8 @@
         "date": "2026-12-23",
         "time": "19:40",
         "court": 2,
-        "homeTeam": "wed-rinnai",
-        "awayTeam": "wed-wildcats",
+        "homeTeam": "wed-mts-fc",
+        "awayTeam": "wed-kuq-e-zi",
         "status": "scheduled"
       },
       {
@@ -3622,8 +3622,8 @@
         "date": "2026-12-23",
         "time": "20:20",
         "court": 2,
-        "homeTeam": "wed-pops",
-        "awayTeam": "wed-ibiza",
+        "homeTeam": "wed-rinnai",
+        "awayTeam": "wed-wildcats",
         "status": "scheduled"
       },
       {
@@ -5026,8 +5026,8 @@
         "date": "2027-05-05",
         "time": "19:40",
         "court": 2,
-        "homeTeam": "wed-misfits",
-        "awayTeam": "wed-goldlink-up",
+        "homeTeam": "wed-goldlink-up",
+        "awayTeam": "wed-kuq-e-zi",
         "status": "scheduled"
       },
       {
@@ -5051,7 +5051,7 @@
         "time": "20:20",
         "court": 2,
         "homeTeam": "wed-mts-fc",
-        "awayTeam": "wed-kuq-e-zi",
+        "awayTeam": "wed-misfits",
         "status": "scheduled"
       },
       {
