@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "competition": {
+    "night": "wednesday",
+    "season": "2026 - Season 2",
+    "competitionSeasonId": "be008d39-f175-45c1-a232-2148d84b1cf9"
+  },
+  "title": "23 December: Goldlink Up and Kuq E Zi fixture swap",
+  "overallNote": "Give Goldlink Up and Kuq E Zi separate 19:40 games on 23 December and move their head-to-head to 5 May, retaining all season pairings.",
+  "changes": [
+    {
+      "operation": "update",
+      "fixtureId": "da1437ac-a241-482c-97c9-3a17613f7204",
+      "expectedFixtureVersion": 5,
+      "reason": "Organiser requested separate 19:40 fixtures for Goldlink Up and Kuq E Zi on 23 December.",
+      "homeTeamName": "AFG",
+      "awayTeamName": "Dream Team",
+      "proposed": {
+        "roundNumber": 9,
+        "date": "2026-12-23",
+        "kickoffTime": "19:00",
+        "court": 1,
+        "homeTeamId": "b7102a75-a3ad-488c-b16e-f6da36e7f7ba",
+        "awayTeamId": "bf6a7c6e-83e0-4d6d-8354-9a89ab679eb3",
+        "publicationState": "published"
+      }
+    },
+    {
+      "operation": "update",
+      "fixtureId": "edb2ba0e-964c-4d49-9d75-d9c2bc6e516b",
+      "expectedFixtureVersion": 4,
+      "reason": "Organiser requested separate 19:40 fixtures for Goldlink Up and Kuq E Zi on 23 December.",
+      "homeTeamName": "Pops",
+      "awayTeamName": "Ibiza",
+      "proposed": {
+        "roundNumber": 9,
+        "date": "2026-12-23",
+        "kickoffTime": "19:00",
+        "court": 2,
+        "homeTeamId": "8902231b-a7f3-474b-96da-c8b3ac09c74b",
+        "awayTeamId": "2c8b11cb-0809-475a-a9e8-d39834c41ccb",
+        "publicationState": "published"
+      }
+    },
+    {
+      "operation": "update",
+      "fixtureId": "d5d695c3-d26a-4b72-8638-1a2dd36ca8a2",
+      "expectedFixtureVersion": 4,
+      "reason": "Organiser requested separate 19:40 fixtures for Goldlink Up and Kuq E Zi on 23 December.",
+      "homeTeamName": "Misfits",
+      "awayTeamName": "Goldlink Up",
+      "proposed": {
+        "roundNumber": 9,
+        "date": "2026-12-23",
+        "kickoffTime": "19:40",
+        "court": 1,
+        "homeTeamId": "92b8f805-41b1-446a-b843-6f7cc7083e90",
+        "awayTeamId": "b3be09fa-1f9e-4501-be80-ae0346804d31",
+        "publicationState": "published"
+      }
+    },
+    {
+      "operation": "update",
+      "fixtureId": "83b3127c-431d-4f83-bdce-65a3a36ff467",
+      "expectedFixtureVersion": 9,
+      "reason": "Organiser requested separate 19:40 fixtures for Goldlink Up and Kuq E Zi on 23 December.",
+      "homeTeamName": "MTS FC",
+      "awayTeamName": "Kuq E Zi",
+      "proposed": {
+        "roundNumber": 9,
+        "date": "2026-12-23",
+        "kickoffTime": "19:40",
+        "court": 2,
+        "homeTeamId": "a4eb0d33-ec37-42c2-bb83-b25ac1f046b5",
+        "awayTeamId": "5b5d3141-f8b7-481e-9e97-9407d8f224b9",
+        "publicationState": "published"
+      }
+    },
+    {
+      "operation": "update",
+      "fixtureId": "a5649a38-42b2-40ec-93a4-32305b30911d",
+      "expectedFixtureVersion": 2,
+      "reason": "Organiser requested separate 19:40 fixtures for Goldlink Up and Kuq E Zi on 23 December.",
+      "homeTeamName": "Rinnai",
+      "awayTeamName": "Wildcats",
+      "proposed": {
+        "roundNumber": 9,
+        "date": "2026-12-23",
+        "kickoffTime": "20:20",
+        "court": 2,
+        "homeTeamId": "8f0b3cd6-a819-411e-b08c-b57a3c9367fe",
+        "awayTeamId": "a7306808-977f-496c-8f6c-3141529ca76c",
+        "publicationState": "published"
+      }
+    },
+    {
+      "operation": "update",
+      "fixtureId": "50cea693-be06-4966-9c21-52450e069bab",
+      "expectedFixtureVersion": 4,
+      "reason": "Organiser requested separate 19:40 fixtures for Goldlink Up and Kuq E Zi on 23 December.",
+      "homeTeamName": "Goldlink Up",
+      "awayTeamName": "Kuq E Zi",
+      "proposed": {
+        "roundNumber": 26,
+        "date": "2027-05-05",
+        "kickoffTime": "19:40",
+        "court": 2,
+        "homeTeamId": "b3be09fa-1f9e-4501-be80-ae0346804d31",
+        "awayTeamId": "5b5d3141-f8b7-481e-9e97-9407d8f224b9",
+        "publicationState": "published"
+      }
+    },
+    {
+      "operation": "update",
+      "fixtureId": "90e5b207-a33d-446a-a62a-30ea3cbe4692",
+      "expectedFixtureVersion": 2,
+      "reason": "Organiser requested separate 19:40 fixtures for Goldlink Up and Kuq E Zi on 23 December.",
+      "homeTeamName": "MTS FC",
+      "awayTeamName": "Misfits",
+      "proposed": {
+        "roundNumber": 26,
+        "date": "2027-05-05",
+        "kickoffTime": "20:20",
+        "court": 2,
+        "homeTeamId": "a4eb0d33-ec37-42c2-bb83-b25ac1f046b5",
+        "awayTeamId": "92b8f805-41b1-446a-b843-6f7cc7083e90",
+        "publicationState": "published"
+      }
+    }
+  ]
+}
