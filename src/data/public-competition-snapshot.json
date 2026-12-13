@@ -35,8 +35,8 @@
         "name": "Buckle City",
         "night": "monday",
         "division": "A",
-        "active": false,
-        "standingsEligible": false,
+        "active": true,
+        "standingsEligible": true,
         "kitColour": "#111111"
       },
       {
@@ -125,8 +125,8 @@
         "name": "King ADL",
         "night": "monday",
         "division": "A",
-        "active": true,
-        "standingsEligible": true,
+        "active": false,
+        "standingsEligible": false,
         "kitColour": "#111111"
       },
       {
@@ -198,7 +198,8 @@
         "night": "wednesday",
         "division": "A",
         "active": false,
-        "standingsEligible": false
+        "standingsEligible": false,
+        "kitColour": "#111111"
       },
       {
         "id": "wed-dream-team",
@@ -314,7 +315,7 @@
         "division": "A",
         "active": true,
         "standingsEligible": true,
-        "kitColour": "#111111"
+        "kitColour": "#F2D34F"
       },
       {
         "id": "wed-unathletico",
@@ -423,7 +424,7 @@
         "time": "20:20",
         "court": 2,
         "homeTeam": "mon-ghazni-united",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "homeScore": 12,
         "awayScore": 5,
         "status": "completed"
@@ -563,7 +564,7 @@
         "time": "21:00",
         "court": 2,
         "homeTeam": "mon-afg",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "homeScore": 5,
         "awayScore": 4,
         "status": "completed"
@@ -604,7 +605,7 @@
         "date": "2026-10-26",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-afg",
         "homeScore": 5,
         "awayScore": 6,
@@ -774,7 +775,7 @@
         "time": "21:00",
         "court": 1,
         "homeTeam": "mon-nassaji-fc",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "homeScore": 8,
         "awayScore": 3,
         "status": "completed"
@@ -900,7 +901,7 @@
         "time": "21:00",
         "court": 2,
         "homeTeam": "mon-jaghori-fc",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "homeScore": 7,
         "awayScore": 3,
         "status": "completed"
@@ -970,7 +971,7 @@
         "time": "20:20",
         "court": 1,
         "homeTeam": "mon-blue-dragons",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "homeScore": 5,
         "awayScore": 8,
         "status": "completed"
@@ -1067,7 +1068,7 @@
         "date": "2026-11-30",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-salvos",
         "homeScore": 2,
         "awayScore": 6,
@@ -1151,7 +1152,7 @@
         "date": "2026-12-07",
         "time": "19:40",
         "court": 2,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-wildcats",
         "homeScore": 1,
         "awayScore": 11,
@@ -1244,7 +1245,7 @@
         "time": "19:40",
         "court": 2,
         "homeTeam": "mon-kroos-kontrol",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "status": "scheduled"
       },
       {
@@ -1339,7 +1340,7 @@
         "date": "2026-12-21",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-ghazni-united",
         "status": "scheduled"
       },
@@ -1447,7 +1448,7 @@
         "date": "2027-01-11",
         "time": "21:00",
         "court": 1,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-xaywan",
         "status": "scheduled"
       },
@@ -1520,7 +1521,7 @@
         "time": "20:20",
         "court": 2,
         "homeTeam": "mon-misfits",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "status": "scheduled"
       },
       {
@@ -1615,7 +1616,7 @@
         "date": "2027-01-25",
         "time": "21:00",
         "court": 1,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-black-magic",
         "status": "scheduled"
       },
@@ -1663,7 +1664,7 @@
         "date": "2027-02-01",
         "time": "19:40",
         "court": 2,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-kroos-kontrol",
         "status": "scheduled"
       },
@@ -1772,7 +1773,7 @@
         "time": "20:20",
         "court": 2,
         "homeTeam": "mon-goldlink-up",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "status": "scheduled"
       },
       {
@@ -1831,7 +1832,7 @@
         "date": "2027-02-15",
         "time": "19:40",
         "court": 2,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-blue-dragons",
         "status": "scheduled"
       },
@@ -1916,7 +1917,7 @@
         "time": "19:40",
         "court": 2,
         "homeTeam": "mon-xaywan",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "status": "scheduled"
       },
       {
@@ -2036,7 +2037,7 @@
         "time": "21:00",
         "court": 2,
         "homeTeam": "mon-wildcats",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "status": "scheduled"
       },
       {
@@ -2119,7 +2120,7 @@
         "date": "2027-03-15",
         "time": "21:00",
         "court": 1,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-hakims-team",
         "status": "scheduled"
       },
@@ -2191,7 +2192,7 @@
         "date": "2027-03-22",
         "time": "20:20",
         "court": 2,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-jaghori-fc",
         "status": "scheduled"
       },
@@ -2263,7 +2264,7 @@
         "date": "2027-04-05",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-misfits",
         "status": "scheduled"
       },
@@ -2371,7 +2372,7 @@
         "date": "2027-04-12",
         "time": "21:00",
         "court": 2,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-nassaji-fc",
         "status": "scheduled"
       },
@@ -2420,7 +2421,7 @@
         "time": "19:40",
         "court": 2,
         "homeTeam": "mon-hakims-team",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "status": "scheduled"
       },
       {
@@ -2528,7 +2529,7 @@
         "time": "20:20",
         "court": 2,
         "homeTeam": "mon-salvos",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "status": "scheduled"
       },
       {
@@ -2623,7 +2624,7 @@
         "date": "2027-05-03",
         "time": "21:00",
         "court": 2,
-        "homeTeam": "mon-king-adl",
+        "homeTeam": "mon-buckle-city",
         "awayTeam": "mon-goldlink-up",
         "status": "scheduled"
       },
@@ -2672,7 +2673,7 @@
         "time": "19:40",
         "court": 2,
         "homeTeam": "mon-black-magic",
-        "awayTeam": "mon-king-adl",
+        "awayTeam": "mon-buckle-city",
         "status": "scheduled"
       },
       {
@@ -5067,7 +5068,22 @@
         "status": "scheduled"
       }
     ],
-    "standingsAdjustments": [],
+    "standingsAdjustments": [
+      {
+        "id": "mon-buckle-city-first-stint-offset-2026-12-13",
+        "night": "monday",
+        "division": "A",
+        "teamId": "mon-buckle-city",
+        "played": -5,
+        "won": -2,
+        "drawn": -1,
+        "lost": -2,
+        "goalsFor": -28,
+        "goalsAgainst": -30,
+        "points": -7,
+        "note": "Buckle City inherited King ADL’s place and record. This offsets only Buckle City’s five earlier matches for its ladder total. Those matches and opponents’ standings credits remain recorded."
+      }
+    ],
     "seasonNames": {
       "monday": "2026 - Season 2",
       "wednesday": "2026 - Season 2"
