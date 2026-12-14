@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "competition": {
+    "night": "wednesday",
+    "season": "2026 - Season 2",
+    "competitionSeasonId": "be008d39-f175-45c1-a232-2148d84b1cf9"
+  },
+  "title": "16 December: Kawsar one-night 21:00 fixture swap",
+  "overallNote": "Kawsar FC is only available at 21:00 on 16 December. Update five later assignments to preserve all pairings.",
+  "changes": [
+    {
+      "operation": "update",
+      "fixtureId": "828817f8-47d1-4e40-95a4-e0ef75570468",
+      "expectedFixtureVersion": 2,
+      "reason": "Arrange the one-night kickoff exception and preserve opponent totals.",
+      "homeTeamName": "Xaywan",
+      "awayTeamName": "AFG",
+      "proposed": {
+        "roundNumber": 8,
+        "date": "2026-12-16",
+        "kickoffTime": "19:00",
+        "court": 1,
+        "homeTeamId": "435af587-f6ea-5030-a097-94ad466481c2",
+        "awayTeamId": "b7102a75-a3ad-488c-b16e-f6da36e7f7ba",
+        "publicationState": "published"
+      }
+    },
+    {
+      "operation": "update",
+      "fixtureId": "90e1ad4e-ba87-444f-a043-701faac49180",
+      "expectedFixtureVersion": 6,
+      "reason": "Arrange the one-night kickoff exception and preserve opponent totals.",
+      "homeTeamName": "Kawsar FC",
+      "awayTeamName": "Umoja Stars",
+      "proposed": {
+        "roundNumber": 8,
+        "date": "2026-12-16",
+        "kickoffTime": "21:00",
+        "court": 1,
+        "homeTeamId": "3a2cbf2d-326d-4a3b-bd94-56ac4f46a999",
+        "awayTeamId": "bafe147f-c3ac-4285-8159-f8e13a06e067",
+        "publicationState": "published"
+      }
+    },
+    {
+      "operation": "update",
+      "fixtureId": "2d2d03ee-4b69-4b4d-bb4c-17aaee804747",
+      "expectedFixtureVersion": 6,
+      "reason": "Arrange the one-night kickoff exception and preserve opponent totals.",
+      "homeTeamName": "Kawsar FC",
+      "awayTeamName": "AFG",
+      "proposed": {
+        "roundNumber": 10,
+        "date": "2027-01-13",
+        "kickoffTime": "19:00",
+        "court": 2,
+        "homeTeamId": "3a2cbf2d-326d-4a3b-bd94-56ac4f46a999",
+        "awayTeamId": "b7102a75-a3ad-488c-b16e-f6da36e7f7ba",
+        "publicationState": "published"
+      }
+    },
+    {
+      "operation": "update",
+      "fixtureId": "48968806-59fa-480a-9290-c537c92e0a7a",
+      "expectedFixtureVersion": 6,
+      "reason": "Arrange the one-night kickoff exception and preserve opponent totals.",
+      "homeTeamName": "Goldlink Up",
+      "awayTeamName": "Ghazni United",
+      "proposed": {
+        "roundNumber": 10,
+        "date": "2027-01-13",
+        "kickoffTime": "20:20",
+        "court": 1,
+        "homeTeamId": "b3be09fa-1f9e-4501-be80-ae0346804d31",
+        "awayTeamId": "b4b3cb39-f59c-4ea3-b176-8e637bfb7e8b",
+        "publicationState": "published"
+      }
+    },
+    {
+      "operation": "update",
+      "fixtureId": "88e6f9f1-2c5a-4c70-90ed-62dcf5090c01",
+      "expectedFixtureVersion": 3,
+      "reason": "Arrange the one-night kickoff exception and preserve opponent totals.",
+      "homeTeamName": "Xaywan",
+      "awayTeamName": "Umoja Stars",
+      "proposed": {
+        "roundNumber": 10,
+        "date": "2027-01-13",
+        "kickoffTime": "21:00",
+        "court": 1,
+        "homeTeamId": "435af587-f6ea-5030-a097-94ad466481c2",
+        "awayTeamId": "bafe147f-c3ac-4285-8159-f8e13a06e067",
+        "publicationState": "published"
+      }
+    },
+    {
+      "operation": "update",
+      "fixtureId": "b0fbb4e3-2c85-427e-98d5-0f9530f90867",
+      "expectedFixtureVersion": 8,
+      "reason": "Arrange the one-night kickoff exception and preserve opponent totals.",
+      "homeTeamName": "Ghazni United",
+      "awayTeamName": "Kawsar FC",
+      "proposed": {
+        "roundNumber": 14,
+        "date": "2027-02-10",
+        "kickoffTime": "20:20",
+        "court": 1,
+        "homeTeamId": "b4b3cb39-f59c-4ea3-b176-8e637bfb7e8b",
+        "awayTeamId": "3a2cbf2d-326d-4a3b-bd94-56ac4f46a999",
+        "publicationState": "published"
+      }
+    },
+    {
+      "operation": "update",
+      "fixtureId": "6c98473c-48eb-45cf-bc97-7614b613f77a",
+      "expectedFixtureVersion": 2,
+      "reason": "Arrange the one-night kickoff exception and preserve opponent totals.",
+      "homeTeamName": "Umoja Stars",
+      "awayTeamName": "Goldlink Up",
+      "proposed": {
+        "roundNumber": 14,
+        "date": "2027-02-10",
+        "kickoffTime": "21:00",
+        "court": 1,
+        "homeTeamId": "bafe147f-c3ac-4285-8159-f8e13a06e067",
+        "awayTeamId": "b3be09fa-1f9e-4501-be80-ae0346804d31",
+        "publicationState": "published"
+      }
+    }
+  ]
+}

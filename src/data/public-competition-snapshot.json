@@ -3479,7 +3479,7 @@
         "date": "2026-12-16",
         "time": "19:00",
         "court": 1,
-        "homeTeam": "wed-hazara-united",
+        "homeTeam": "wed-xaywan",
         "awayTeam": "wed-afg",
         "status": "scheduled"
       },
@@ -3551,7 +3551,7 @@
         "date": "2026-12-16",
         "time": "21:00",
         "court": 1,
-        "homeTeam": "wed-xaywan",
+        "homeTeam": "wed-hazara-united",
         "awayTeam": "wed-umoja-stars",
         "status": "scheduled"
       },
@@ -3659,7 +3659,7 @@
         "date": "2027-01-13",
         "time": "19:00",
         "court": 2,
-        "homeTeam": "wed-xaywan",
+        "homeTeam": "wed-hazara-united",
         "awayTeam": "wed-afg",
         "status": "scheduled"
       },
@@ -3695,8 +3695,8 @@
         "date": "2027-01-13",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-ghazni-united",
-        "awayTeam": "wed-hazara-united",
+        "homeTeam": "wed-goldlink-up",
+        "awayTeam": "wed-ghazni-united",
         "status": "scheduled"
       },
       {
@@ -3719,8 +3719,8 @@
         "date": "2027-01-13",
         "time": "21:00",
         "court": 1,
-        "homeTeam": "wed-umoja-stars",
-        "awayTeam": "wed-goldlink-up",
+        "homeTeam": "wed-xaywan",
+        "awayTeam": "wed-umoja-stars",
         "status": "scheduled"
       },
       {
@@ -4031,8 +4031,8 @@
         "date": "2027-02-10",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-goldlink-up",
-        "awayTeam": "wed-ghazni-united",
+        "homeTeam": "wed-ghazni-united",
+        "awayTeam": "wed-hazara-united",
         "status": "scheduled"
       },
       {
@@ -4055,8 +4055,8 @@
         "date": "2027-02-10",
         "time": "21:00",
         "court": 1,
-        "homeTeam": "wed-hazara-united",
-        "awayTeam": "wed-umoja-stars",
+        "homeTeam": "wed-umoja-stars",
+        "awayTeam": "wed-goldlink-up",
         "status": "scheduled"
       },
       {
