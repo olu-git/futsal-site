@@ -3510,15 +3510,15 @@
         "status": "scheduled"
       },
       {
-        "id": "32592fed-adb6-4622-87f9-db61a2d61a4a",
+        "id": "79fc7811-5c80-43c3-b8ca-e891011acda5",
         "night": "wednesday",
         "division": "A",
         "round": 8,
         "date": "2026-12-16",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "wed-rinnai",
-        "awayTeam": "wed-dream-team",
+        "homeTeam": "wed-goldlink-up",
+        "awayTeam": "wed-pops",
         "status": "scheduled"
       },
       {
@@ -3534,15 +3534,15 @@
         "status": "scheduled"
       },
       {
-        "id": "79fc7811-5c80-43c3-b8ca-e891011acda5",
+        "id": "32592fed-adb6-4622-87f9-db61a2d61a4a",
         "night": "wednesday",
         "division": "A",
         "round": 8,
         "date": "2026-12-16",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-goldlink-up",
-        "awayTeam": "wed-pops",
+        "homeTeam": "wed-rinnai",
+        "awayTeam": "wed-dream-team",
         "status": "scheduled"
       },
       {
