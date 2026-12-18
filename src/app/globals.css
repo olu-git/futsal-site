@@ -1137,6 +1137,11 @@ body { font-size: var(--type-body); line-height: var(--leading-body); }
 .no-games-notice a { color: white; font: 400 var(--type-action)/var(--leading-body) var(--font-mono); text-decoration: underline; text-underline-offset: 4px; }
 .no-games-notice a:focus-visible { outline: 2px solid white; outline-offset: 5px; }
 
+.year-end-notice { margin-block: 20px; padding: clamp(16px, 2.5vw, 28px); background: var(--fis-red-dark); color: var(--fis-white); box-shadow: var(--fis-shadow); }
+.year-end-notice h2 { margin: 0 0 12px; font: 400 var(--type-card-title)/var(--leading-heading) var(--font-mono); }
+.year-end-notice p { margin: 0; font: 400 var(--type-body)/var(--leading-body) var(--font-sans); }
+.year-end-notice p + p { margin-top: 8px; }
+
 /* Natural-colour matchday photography with neutral shading for readable text. */
 .page-hero.with-image.competition-photo-hero { min-height: 400px; }
 .page-hero.with-image.competition-hero-monday .hero-image { object-position: center 56%; }

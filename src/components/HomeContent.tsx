@@ -11,6 +11,7 @@ import { nightLabel, nightPath } from "@/lib/utils";
 import type { FinalsSeasonData } from "@/lib/finals";
 import KnockoutPreview from "./KnockoutPreview";
 import HomeTvFeature from "./HomeTvFeature";
+import YearEndNotice from "./YearEndNotice";
 
 const serverDate = () => "";
 
@@ -19,6 +20,7 @@ export default function HomeContent({ initial, finals }: { initial: PublicCompet
   const { views, source } = usePublicCompetition(initial);
   const { monday, wednesday } = views;
   return <div className="home-public">
+    <YearEndNotice today={today} />
     <HomeHero seasonName={monday.seasonName ?? wednesday.seasonName} />
     <SnapshotNotice source={source} />
     <section className="fis-section fis-container" id="next-fixtures">

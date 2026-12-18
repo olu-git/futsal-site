@@ -3495,7 +3495,9 @@
         "court": 1,
         "homeTeam": "wed-xaywan",
         "awayTeam": "wed-afg",
-        "status": "scheduled"
+        "homeScore": 5,
+        "awayScore": 5,
+        "status": "completed"
       },
       {
         "id": "7274937f-5d2e-45f6-9f64-2c28dcd0803d",
@@ -3507,7 +3509,9 @@
         "court": 2,
         "homeTeam": "wed-misfits",
         "awayTeam": "wed-kuq-e-zi",
-        "status": "scheduled"
+        "homeScore": 8,
+        "awayScore": 9,
+        "status": "completed"
       },
       {
         "id": "79fc7811-5c80-43c3-b8ca-e891011acda5",
@@ -3519,7 +3523,9 @@
         "court": 1,
         "homeTeam": "wed-goldlink-up",
         "awayTeam": "wed-pops",
-        "status": "scheduled"
+        "homeScore": 3,
+        "awayScore": 3,
+        "status": "completed"
       },
       {
         "id": "4c754f54-88ad-4f49-8357-96036e3f57f8",
@@ -3531,7 +3537,9 @@
         "court": 2,
         "homeTeam": "wed-wildcats",
         "awayTeam": "wed-ghazni-united",
-        "status": "scheduled"
+        "homeScore": 12,
+        "awayScore": 5,
+        "status": "completed"
       },
       {
         "id": "32592fed-adb6-4622-87f9-db61a2d61a4a",
@@ -3543,7 +3551,9 @@
         "court": 1,
         "homeTeam": "wed-rinnai",
         "awayTeam": "wed-dream-team",
-        "status": "scheduled"
+        "homeScore": 4,
+        "awayScore": 7,
+        "status": "completed"
       },
       {
         "id": "1fccbbd1-a17d-4526-ae21-7b85c3bcf7f6",
@@ -3555,7 +3565,9 @@
         "court": 2,
         "homeTeam": "wed-mts-fc",
         "awayTeam": "wed-ibiza",
-        "status": "scheduled"
+        "homeScore": 1,
+        "awayScore": 9,
+        "status": "completed"
       },
       {
         "id": "90e1ad4e-ba87-444f-a043-701faac49180",
@@ -3567,7 +3579,9 @@
         "court": 1,
         "homeTeam": "wed-hazara-united",
         "awayTeam": "wed-umoja-stars",
-        "status": "scheduled"
+        "homeScore": 4,
+        "awayScore": 6,
+        "status": "completed"
       },
       {
         "id": "da1437ac-a241-482c-97c9-3a17613f7204",

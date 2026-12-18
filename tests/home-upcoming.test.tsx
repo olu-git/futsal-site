@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { renderToStaticMarkup } from "react-dom/server";
 import HomeUpcomingFixtures from "../src/components/HomeUpcomingFixtures";
+import YearEndNotice from "../src/components/YearEndNotice";
 import { melbourneToday } from "../src/lib/site-notices";
 import type { CompetitionView } from "../src/lib/use-public-competition";
 
@@ -14,6 +15,16 @@ function competition(night: "monday" | "wednesday", date: string): CompetitionVi
   };
 }
 const competitions = [competition("monday", "2026-11-02"), competition("wednesday", "2026-11-04")];
+
+test("Year-end notice updates after the final playing night and expires on the return date", () => {
+  const render = (today: string) => renderToStaticMarkup(<YearEndNotice today={today} />);
+  assert.equal(render("2026-12-18"), "");
+  assert.match(render("2026-12-19"), /last week of league fixtures/);
+  assert.match(render("2026-12-23"), /last week of league fixtures/);
+  assert.match(render("2026-12-24"), /finished for the year/);
+  assert.match(render("2027-01-10"), /Monday 11 January 2027/);
+  assert.equal(render("2027-01-11"), "");
+});
 
 test("Home shows only the centred Wednesday closure until Melbourne Thursday midnight", () => {
   const before = renderToStaticMarkup(<HomeUpcomingFixtures competitions={competitions} today={melbourneToday(new Date("2026-10-28T12:59:59Z"))} />);
