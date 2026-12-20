@@ -29,8 +29,8 @@ export default function CompetitionContent({ night, initial }: {
   const seasonOptions = [{ id: "current", name: views[night].seasonName ?? "Current Season" }, ...(views.history ?? [])].sort((a,b) => compareSeasonNames(a.name,b.name));
   const knockout = selectedArchive ? historicalFinals(selectedArchive.id, night) : undefined;
   return <div className="competition-public">
-    <YearEndNotice today={today} />
     <CompetitionHero night={night} nightName={nightLabel(night)} teamCount={competition.teams.length} />
+    <YearEndNotice today={today} />
     <SnapshotNotice source={source} />
     <section className="fis-container competition-season-selection" aria-label="Season selection">
       <div className="season-selection-bar">

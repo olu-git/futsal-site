@@ -20,8 +20,8 @@ export default function HomeContent({ initial, finals }: { initial: PublicCompet
   const { views, source } = usePublicCompetition(initial);
   const { monday, wednesday } = views;
   return <div className="home-public">
-    <YearEndNotice today={today} />
     <HomeHero seasonName={monday.seasonName ?? wednesday.seasonName} />
+    <YearEndNotice today={today} />
     <SnapshotNotice source={source} />
     <section className="fis-section fis-container" id="next-fixtures">
       <h2 className="section-title">Upcoming Fixtures</h2>
