@@ -4,7 +4,7 @@ The FIS production project has the initial schema, administrator access, complet
 
 ## Operating boundaries
 
-1. Use `/admin/` for routine results, fixture, team, standing-adjustment, and season work. Published-result corrections and other changes must follow their reviewed RPC workflows.
+1. Use `/admin/` for routine results, fixture, team, standing-adjustment, and season work. First-time score entry may use the standing organiser approval for the guarded SQL fallback documented in [AGENTS.md](../AGENTS.md#checks-and-operations). Published-result corrections and other changes must follow their reviewed RPC workflows.
 2. Keep only the Supabase URL and publishable key in browser configuration. Never expose or commit a secret/service-role key or a database password.
 3. For a new migration, first use the guarded disposable verification package and the appropriate read-only production preflight/postflight in `tests/`, `verification/`, and `production/`. The retained runbooks describe those procedures as historical records and future diagnostic references, not instructions to reapply installed migrations.
 4. Use [SEASON_IMPORT.md](SEASON_IMPORT.md) for the already-completed import's source and artifact boundaries. Do not run `current-season-import.sql` again for a routine team-name or finals change.
