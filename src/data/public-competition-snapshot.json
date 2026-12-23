@@ -3607,7 +3607,9 @@
         "court": 1,
         "homeTeam": "wed-misfits",
         "awayTeam": "wed-goldlink-up",
-        "status": "scheduled"
+        "homeScore": 13,
+        "awayScore": 4,
+        "status": "completed"
       },
       {
         "id": "edb2ba0e-964c-4d49-9d75-d9c2bc6e516b",
@@ -3619,7 +3621,9 @@
         "court": 2,
         "homeTeam": "wed-pops",
         "awayTeam": "wed-ibiza",
-        "status": "scheduled"
+        "homeScore": 8,
+        "awayScore": 3,
+        "status": "completed"
       },
       {
         "id": "da1437ac-a241-482c-97c9-3a17613f7204",
@@ -3629,9 +3633,11 @@
         "date": "2026-12-23",
         "time": "19:40",
         "court": 1,
-        "homeTeam": "wed-hazara-united",
+        "homeTeam": "wed-wildcats",
         "awayTeam": "wed-dream-team",
-        "status": "scheduled"
+        "homeScore": 3,
+        "awayScore": 5,
+        "status": "completed"
       },
       {
         "id": "83b3127c-431d-4f83-bdce-65a3a36ff467",
@@ -3643,7 +3649,9 @@
         "court": 2,
         "homeTeam": "wed-kuq-e-zi",
         "awayTeam": "wed-xaywan",
-        "status": "scheduled"
+        "homeScore": 9,
+        "awayScore": 0,
+        "status": "completed"
       },
       {
         "id": "d3b3ee07-53b7-48c2-9e93-36d49600190e",
@@ -3653,9 +3661,11 @@
         "date": "2026-12-23",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-wildcats",
+        "homeTeam": "wed-hazara-united",
         "awayTeam": "wed-umoja-stars",
-        "status": "scheduled"
+        "homeScore": 8,
+        "awayScore": 4,
+        "status": "completed"
       },
       {
         "id": "a5649a38-42b2-40ec-93a4-32305b30911d",
@@ -4089,7 +4099,7 @@
         "date": "2027-02-10",
         "time": "20:20",
         "court": 2,
-        "homeTeam": "wed-wildcats",
+        "homeTeam": "wed-goldlink-up",
         "awayTeam": "wed-mts-fc",
         "status": "scheduled"
       },
@@ -4102,7 +4112,7 @@
         "time": "21:00",
         "court": 1,
         "homeTeam": "wed-umoja-stars",
-        "awayTeam": "wed-goldlink-up",
+        "awayTeam": "wed-wildcats",
         "status": "scheduled"
       },
       {
@@ -4113,7 +4123,7 @@
         "date": "2027-02-17",
         "time": "19:00",
         "court": 1,
-        "homeTeam": "wed-wildcats",
+        "homeTeam": "wed-pops",
         "awayTeam": "wed-dream-team",
         "status": "scheduled"
       },
@@ -4161,7 +4171,7 @@
         "date": "2027-02-17",
         "time": "20:20",
         "court": 1,
-        "homeTeam": "wed-pops",
+        "homeTeam": "wed-wildcats",
         "awayTeam": "wed-mts-fc",
         "status": "scheduled"
       },
@@ -4318,7 +4328,7 @@
         "time": "19:40",
         "court": 2,
         "homeTeam": "wed-mts-fc",
-        "awayTeam": "wed-goldlink-up",
+        "awayTeam": "wed-pops",
         "status": "scheduled"
       },
       {
@@ -4354,7 +4364,7 @@
         "time": "21:00",
         "court": 1,
         "homeTeam": "wed-umoja-stars",
-        "awayTeam": "wed-pops",
+        "awayTeam": "wed-goldlink-up",
         "status": "scheduled"
       },
       {
